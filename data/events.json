@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T13:16:10-05:00",
+ "generated_at": "2026-11-28T19:41:54-05:00",
  "window": {
   "start": "2026-11-28",
   "end": "2026-12-05"
@@ -22,7 +22,7 @@
    "error": null,
    "n_events": 119,
    "n_food": 2,
-   "seconds": 0.3
+   "seconds": 0.6
   },
   {
    "id": "hks",
@@ -32,7 +32,7 @@
    "error": null,
    "n_events": 23,
    "n_food": 2,
-   "seconds": 2.3
+   "seconds": 4.3
   },
   {
    "id": "hls",
@@ -42,7 +42,7 @@
    "error": null,
    "n_events": 10,
    "n_food": 6,
-   "seconds": 6.0
+   "seconds": 7.0
   },
   {
    "id": "college",
@@ -52,7 +52,7 @@
    "error": null,
    "n_events": 86,
    "n_food": 7,
-   "seconds": 0.8
+   "seconds": 0.3
   },
   {
    "id": "ash",
@@ -72,7 +72,7 @@
    "error": null,
    "n_events": 3,
    "n_food": 1,
-   "seconds": 11.0
+   "seconds": 8.8
   },
   {
    "id": "fairbank",
@@ -82,7 +82,7 @@
    "error": null,
    "n_events": 1,
    "n_food": 0,
-   "seconds": 6.2
+   "seconds": 0.1
   },
   {
    "id": "newsletter",
@@ -92,7 +92,7 @@
    "error": null,
    "n_events": 6,
    "n_food": 2,
-   "seconds": 37.4
+   "seconds": 26.5
   },
   {
    "id": "suggested",
@@ -102,7 +102,7 @@
    "error": null,
    "n_events": 1,
    "n_food": 0,
-   "seconds": 1.4
+   "seconds": 2.6
   }
  ],
  "stats": {
@@ -112,7 +112,7 @@
   "forwarded": 3,
   "forwarded_listed": 2,
   "food_restricted": 12,
-  "seconds": 41.9
+  "seconds": 32.3
  },
  "events": [
   {
@@ -506,51 +506,8 @@
    "walk_min": 7
   },
   {
-   "id": "bf40cb60fc14",
-   "title": "Events Calendar",
-   "url": "https://hls.harvard.edu/calendar/",
-   "source_id": "suggested",
-   "source_name": "Suggested calendar: HLS",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-11-28T12:00:00-05:00",
-   "end": null,
-   "date": "2026-11-28",
-   "all_day": true,
-   "location": "",
-   "online": false,
-   "host": "",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Showing 0 events for the week starting 11/28/2026 Compact View There are no events today.",
-   "blurb": "",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Harvard Law School",
-   "lat": 42.379106,
-   "lon": -71.119679,
-   "geo_method": "host",
-   "walk_min": 10
-  },
-  {
    "id": "7107b39541a9",
-   "title": "Harvard University Football at Monmouth University - FCS Playoffs First Round",
+   "title": "[W] Harvard University Football at Monmouth University - FCS Playoffs First Round",
    "url": "https://events.college.harvard.edu/event/224569-harvard-university-football-vs-fcs-first-round",
    "source_id": "college",
    "source_name": "Harvard College events",
@@ -581,7 +538,7 @@
     "evidence": "Harvard College calendar, no sign it is open to others",
     "basis": "default"
    },
-   "summary": "Harvard University Football at Monmouth University - FCS Playoffs First Round TV: ESPN+ Streaming Video: https://www.espn.com/watch/player/_/id/ec3a5849-159c-47cc-8e80-5eca74f0ee66 Streaming Audio: https://t.co/OvoN0tGrN8 URL:https://gocrimson.com/calendar.aspx?game_id=33147&sport_id=5",
+   "summary": "[W] Harvard University Football at Monmouth University - FCS Playoffs First Round W 41-34 TV: ESPN+ Streaming Video: https://www.espn.com/watch/player/_/id/ec3a5849-159c-47cc-8e80-5eca74f0ee66 Streaming Audio: https://t.co/OvoN0tGrN8 URL:https://gocrimson.com/calendar.aspx?game_id=33147&sport_id=5",
    "blurb": "",
    "event_page": true,
    "notes": "",
@@ -590,49 +547,6 @@
    "lon": null,
    "geo_method": null,
    "walk_min": null
-  },
-  {
-   "id": "7e892b423928",
-   "title": "Harvard University Men’s Basketball vs Fordham University - Youth Day",
-   "url": "https://events.college.harvard.edu/event/224568-harvard-university-mens-basketball-vs-fordham",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-11-28T14:00:00-05:00",
-   "end": "2026-11-28T16:00:00-05:00",
-   "date": "2026-11-28",
-   "all_day": false,
-   "location": "Lavietes Pavilion",
-   "online": false,
-   "host": "Main Calendar",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Harvard College students",
-    "evidence": "Harvard College calendar, no sign it is open to others",
-    "basis": "default"
-   },
-   "summary": "Harvard University Men’s Basketball vs Fordham University - Youth Day TV: ESPN+ Streaming Video: https://www.espn.com/watch/ Tickets: https://gocrimson.evenue.net/event/MB26/MB05?utm_source=website&utm_medium=schedule_page&utm_campaign=mbb_fordham URL:https://gocrimson.com/calendar.aspx?game_id=33325&sport_id=8",
-   "blurb": "",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Lavietes Pavilion",
-   "lat": 42.368211,
-   "lon": -71.125267,
-   "geo_method": "source",
-   "walk_min": 24
   },
   {
    "id": "f32b7e3b13d1",
@@ -676,6 +590,49 @@
    "lon": -71.114928,
    "geo_method": "gazetteer",
    "walk_min": 4
+  },
+  {
+   "id": "7e892b423928",
+   "title": "[L] Harvard University Men’s Basketball vs Fordham University - Youth Day",
+   "url": "https://events.college.harvard.edu/event/224568-harvard-university-mens-basketball-vs-fordham",
+   "source_id": "college",
+   "source_name": "Harvard College events",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-11-28T14:00:00-05:00",
+   "end": "2026-11-28T16:00:00-05:00",
+   "date": "2026-11-28",
+   "all_day": false,
+   "location": "Lavietes Pavilion",
+   "online": false,
+   "host": "Main Calendar",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "restricted",
+    "group": "Harvard College students",
+    "evidence": "Harvard College calendar, no sign it is open to others",
+    "basis": "default"
+   },
+   "summary": "[L] Harvard University Men’s Basketball vs Fordham University - Youth Day L 60-63 TV: ESPN+ Streaming Video: https://www.espn.com/watch/ Tickets: https://gocrimson.evenue.net/event/MB26/MB05?utm_source=website&utm_medium=schedule_page&utm_campaign=mbb_fordham…",
+   "blurb": "",
+   "event_page": true,
+   "notes": "",
+   "place_name": "Lavietes Pavilion",
+   "lat": 42.368211,
+   "lon": -71.125267,
+   "geo_method": "source",
+   "walk_min": 24
   },
   {
    "id": "6326668a07a0",
@@ -1281,6 +1238,49 @@
    "lon": -71.114928,
    "geo_method": "gazetteer",
    "walk_min": 4
+  },
+  {
+   "id": "e6f562ddb45b",
+   "title": "Events Calendar",
+   "url": "https://hls.harvard.edu/calendar/",
+   "source_id": "suggested",
+   "source_name": "Suggested calendar: HLS",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-11-29T12:00:00-05:00",
+   "end": null,
+   "date": "2026-11-29",
+   "all_day": true,
+   "location": "",
+   "online": false,
+   "host": "",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Showing 0 events for the week starting 11/29/2026 Compact View There are no events today.",
+   "blurb": "",
+   "event_page": true,
+   "notes": "",
+   "place_name": "Harvard Law School",
+   "lat": 42.379106,
+   "lon": -71.119679,
+   "geo_method": "host",
+   "walk_min": 10
   },
   {
    "id": "9ebcfd82bee4",
@@ -2190,9 +2190,9 @@
    "walk_min": 4
   },
   {
-   "id": "7ae5948b1a41",
+   "id": "603d98857d44",
    "title": "North Korea: Can Nuclear Talks Be Revived and Nuclear Dangers Be Reduced?",
-   "url": "https://www.hks.harvard.edu/events/north-korea-can-nuclear-talks-be-revived-and-nuclear-dangers-be-reduced",
+   "url": "https://www.hks.harvard.edu/index%2Ephp/events/north-korea-can-nuclear-talks-be-revived-and-nuclear-dangers-be-reduced",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -2203,18 +2203,18 @@
    "end": "2026-11-30T13:30:00-05:00",
    "date": "2026-11-30",
    "all_day": false,
-   "location": "Allison Dining Room",
+   "location": "",
    "online": false,
-   "host": "Managing the Atom Project",
+   "host": "",
    "food": {
     "status": "none",
     "types": [],
     "evidence": ""
    },
    "registration": {
-    "status": "required",
-    "evidence": "Registration Required.",
-    "link": "https://hksexeced.tfaforms.net/f/registration?e=a4oPp000001mUWHIA2"
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
    },
    "audience": {
     "level": "unknown",
@@ -2222,15 +2222,15 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "Diplomatic negotiations with North Korea have remained stalled since the collapse of the 2019 Trump–Kim summit in Hanoi. In the intervening years, Pyongyang has expanded and diversified its nuclear and missile capabilities, formally entrenched its nuclear status in domestic law, redefined its relationship with South…",
-   "blurb": "Diplomatic negotiations with North Korea have remained stalled since the collapse of the 2019 Trump–Kim summit in Hanoi. In the intervening years, Pyongyang has expanded and diversified its nuclear and missile capabilities, formally entrenched its nuclear…",
+   "summary": "",
+   "blurb": "",
    "event_page": true,
    "notes": "",
-   "place_name": "Taubman Building, Harvard Kennedy School",
-   "lat": 42.371822,
-   "lon": -71.122151,
-   "geo_method": "gazetteer",
-   "walk_min": 17
+   "place_name": "Harvard Kennedy School",
+   "lat": 42.371989,
+   "lon": -71.121761,
+   "geo_method": "host",
+   "walk_min": 16
   },
   {
    "id": "56fb7f30a8c3",
@@ -3677,9 +3677,9 @@
    "walk_min": null
   },
   {
-   "id": "3900f2610659",
+   "id": "52dfbec16938",
    "title": "The Bitter Struggle: Superintelligence, Superpowers, and the Fate of the World",
-   "url": "https://www.hks.harvard.edu/events/bitter-struggle-superintelligence-superpowers-and-fate-world",
+   "url": "https://www.hks.harvard.edu/index%2ephp/events/bitter-struggle-superintelligence-superpowers-and-fate-world",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -3690,27 +3690,27 @@
    "end": "2026-12-01T14:45:00-05:00",
    "date": "2026-12-01",
    "all_day": false,
-   "location": "Belfer Center Library (l369)",
+   "location": "",
    "online": false,
-   "host": "Belfer Center for Science and International Affairs",
+   "host": "",
    "food": {
     "status": "none",
     "types": [],
     "evidence": ""
    },
    "registration": {
-    "status": "required",
-    "evidence": "Space is limited so please only RSVP if you plan to attend.",
-    "link": "https://hksexeced.tfaforms.net/f/registration?e=a4oPp000001mKNFIA2"
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
    },
    "audience": {
-    "level": "harvard",
+    "level": "unknown",
     "group": "",
-    "evidence": "Attendance is in-person and for HUID holders only.",
-    "basis": "text"
+    "evidence": "",
+    "basis": "none"
    },
-   "summary": "Please join the Belfer Center for Science and International Affairs for a conversation with Ben Buchanan, who served in the Biden administration as the first White House Special Advisor for Artificial Intelligence. Drawing from his new book The Bitter Struggle: Superintelligence, Superpowers, and the Fate of the…",
-   "blurb": "Please join the Belfer Center for Science and International Affairs for a conversation with Ben Buchanan, who served in the Biden administration as the first White House Special Advisor for Artificial Intelligence. Drawing from his new book The Bitter…",
+   "summary": "",
+   "blurb": "",
    "event_page": true,
    "notes": "",
    "place_name": "Harvard Kennedy School",
@@ -5547,19 +5547,19 @@
    "walk_min": 7
   },
   {
-   "id": "2d3875099a5a",
-   "title": "The Breakdown with Erica Chenoweth and Steve Levitsky (Tenth Session)",
-   "url": "https://ash.harvard.edu/events/the-breakdown-with-erica-chenoweth-and-steve-levitsky-tenth-session/",
-   "source_id": "ash",
-   "source_name": "Ash Center (HKS)",
+   "id": "ad09b9f53f3f",
+   "title": "The Breakdown with Erica Chenoweth and Steve Levitsky - December 2, 2026",
+   "url": "https://www.hks.harvard.edu/index%2Ephp/events/breakdown-erica-chenoweth-and-steve-levitsky-december-2-2026",
+   "source_id": "hks",
+   "source_name": "Harvard Kennedy School",
    "also_listed": [
     {
-     "source_name": "Harvard Kennedy School",
-     "url": "https://www.hks.harvard.edu/events/breakdown-erica-chenoweth-and-steve-levitsky-december-2-2026"
+     "source_name": "Ash Center (HKS)",
+     "url": "https://ash.harvard.edu/events/the-breakdown-with-erica-chenoweth-and-steve-levitsky-tenth-session/"
     }
    ],
    "aliases": [
-    "ad09b9f53f3f"
+    "dc33da1b0bd9"
    ],
    "suggested": null,
    "forwarded": null,
@@ -5567,9 +5567,9 @@
    "end": "2026-12-02T17:00:00-05:00",
    "date": "2026-12-02",
    "all_day": false,
-   "location": "Zoom Webinar",
-   "online": true,
-   "host": "Ash Center for Democratic Governance",
+   "location": "",
+   "online": false,
+   "host": "",
    "food": {
     "status": "none",
     "types": [],
@@ -5586,15 +5586,15 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "Join Erica Chenoweth and Steven Levitsky for the tenth session of The Breakdown, a webinar series on the ongoing struggle for American democracy. Join Erica Chenoweth and Steven Levitsky for the tenth session of The Breakdown, a webinar series on the ongoing struggle for American democracy. Each month, Chenoweth and…",
+   "summary": "",
    "blurb": "the tenth session of The Breakdown, a webinar series on the ongoing struggle for American democracy. the tenth session of The Breakdown, a webinar series on the ongoing struggle for American democracy. Each month, Chenoweth and Levitsky will break down key…",
    "event_page": true,
    "notes": "",
-   "place_name": "",
-   "lat": null,
-   "lon": null,
-   "geo_method": null,
-   "walk_min": null
+   "place_name": "Harvard Kennedy School",
+   "lat": 42.371989,
+   "lon": -71.121761,
+   "geo_method": "host",
+   "walk_min": 16
   },
   {
    "id": "78462bd50529",
@@ -5726,9 +5726,9 @@
    "walk_min": null
   },
   {
-   "id": "d271ee901ace",
+   "id": "5f4bc1cf869b",
    "title": "The New American Frontier: Job Training for the Next Technological Age",
-   "url": "https://www.hks.harvard.edu/index%2ephp/events/new-american-frontier-job-training-next-technological-age",
+   "url": "https://www.hks.harvard.edu/events/new-american-frontier-job-training-next-technological-age",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -5739,18 +5739,18 @@
    "end": "2026-12-02T19:30:00-05:00",
    "date": "2026-12-02",
    "all_day": false,
-   "location": "",
+   "location": "T-520 Allison Dining Room",
    "online": false,
-   "host": "",
+   "host": "Reimagining the Economy; Malcolm Wiener Center for Social Policy",
    "food": {
     "status": "none",
     "types": [],
     "evidence": ""
    },
    "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
+    "status": "required",
+    "evidence": "RSVP link on the event page",
+    "link": "https://hksexeced.tfaforms.net/f/registration?e=a4oPp000001m0mjIAA"
    },
    "audience": {
     "level": "unknown",
@@ -5758,15 +5758,15 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "",
-   "blurb": "",
+   "summary": "New technologies are reshaping the American economy, and this time, the gains don’t have to be limited to those with a four-year degree. In The New American Frontier, Rachel Lipson takes us to seven regions where new technologies have landed first, from batteries in Michigan and AI data centers in Virginia to small…",
+   "blurb": "New technologies are reshaping the American economy, and this time, the gains don’t have to be limited to those with a four-year degree. In The New American Frontier, Rachel Lipson takes us to seven regions where new technologies have landed first, from…",
    "event_page": true,
    "notes": "",
-   "place_name": "Harvard Kennedy School",
-   "lat": 42.371989,
-   "lon": -71.121761,
-   "geo_method": "host",
-   "walk_min": 16
+   "place_name": "Taubman Building, Harvard Kennedy School",
+   "lat": 42.371822,
+   "lon": -71.122151,
+   "geo_method": "gazetteer",
+   "walk_min": 17
   },
   {
    "id": "5c5b6e819ad4",
@@ -7266,9 +7266,9 @@
    "walk_min": 14
   },
   {
-   "id": "59845d9e6d3e",
+   "id": "31ef3ecf484f",
    "title": "Film and Discussion on Critical Minerals: The Human Side of the Global Race",
-   "url": "https://www.hks.harvard.edu/index%2ephp/events/film-and-discussion-critical-minerals-human-side-global-race",
+   "url": "https://www.hks.harvard.edu/events/film-and-discussion-critical-minerals-human-side-global-race",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -7279,18 +7279,18 @@
    "end": "2026-12-03T17:45:00-05:00",
    "date": "2026-12-03",
    "all_day": false,
-   "location": "",
+   "location": "L-324 Fainsod Room",
    "online": false,
-   "host": "",
+   "host": "Mossavar-Rahmani Center for Business and Government",
    "food": {
     "status": "none",
     "types": [],
     "evidence": ""
    },
    "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
+    "status": "required",
+    "evidence": "RSVP link on the event page",
+    "link": "https://hksexeced.tfaforms.net/f/registration?e=a4oPp000001mEo5IAE"
    },
    "audience": {
     "level": "unknown",
@@ -7298,15 +7298,15 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "",
-   "blurb": "",
+   "summary": "The 2026 documentary Lithium Rising: The Race for Critical Minerals explores the growing global demand for lithium and other critical minerals, examining the geopolitical, economic, environmental, and social implications of expanding mineral production. Through examples from different regions of the world, it…",
+   "blurb": "The 2026 documentary Lithium Rising: The Race for Critical Minerals explores the growing global demand for lithium and other critical minerals, examining the geopolitical, economic, environmental, and social implications of expanding mineral production.…",
    "event_page": true,
    "notes": "",
-   "place_name": "Harvard Kennedy School",
-   "lat": 42.371989,
-   "lon": -71.121761,
-   "geo_method": "host",
-   "walk_min": 16
+   "place_name": "Littauer Building, Harvard Kennedy School",
+   "lat": 42.371045,
+   "lon": -71.12209,
+   "geo_method": "gazetteer",
+   "walk_min": 18
   },
   {
    "id": "b384faf775f2",
@@ -9940,6 +9940,12 @@
    "sent": "2026-11-23",
    "items": 0,
    "sender": "Hutchins Center for African & African American Research, Har"
+  },
+  {
+   "subject": "Weatherhead Events / Week of November 29, 2026",
+   "sent": "2026-11-28",
+   "items": 0,
+   "sender": "Weatherhead Center for International Affairs"
   }
  ]
 }
