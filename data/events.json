@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T13:44:28-05:00",
+ "generated_at": "2026-11-29T20:24:00-05:00",
  "window": {
   "start": "2026-11-29",
   "end": "2026-12-06"
@@ -22,7 +22,7 @@
    "error": null,
    "n_events": 124,
    "n_food": 2,
-   "seconds": 0.3
+   "seconds": 0.6
   },
   {
    "id": "hks",
@@ -32,7 +32,7 @@
    "error": null,
    "n_events": 23,
    "n_food": 2,
-   "seconds": 1.8
+   "seconds": 2.1
   },
   {
    "id": "hls",
@@ -40,7 +40,7 @@
    "homepage": "https://hls.harvard.edu/calendar/",
    "ok": true,
    "error": null,
-   "n_events": 10,
+   "n_events": 12,
    "n_food": 6,
    "seconds": 6.6
   },
@@ -50,9 +50,9 @@
    "homepage": "https://events.college.harvard.edu/",
    "ok": true,
    "error": null,
-   "n_events": 100,
-   "n_food": 10,
-   "seconds": 1.2
+   "n_events": 99,
+   "n_food": 9,
+   "seconds": 0.5
   },
   {
    "id": "ash",
@@ -72,7 +72,7 @@
    "error": null,
    "n_events": 3,
    "n_food": 1,
-   "seconds": 9.7
+   "seconds": 9.9
   },
   {
    "id": "fairbank",
@@ -82,7 +82,7 @@
    "error": null,
    "n_events": 1,
    "n_food": 0,
-   "seconds": 6.7
+   "seconds": 0.1
   },
   {
    "id": "newsletter",
@@ -90,9 +90,9 @@
    "homepage": "",
    "ok": true,
    "error": null,
-   "n_events": 6,
-   "n_food": 2,
-   "seconds": 44.7
+   "n_events": 7,
+   "n_food": 3,
+   "seconds": 26.4
   },
   {
    "id": "suggested",
@@ -102,17 +102,17 @@
    "error": null,
    "n_events": 1,
    "n_food": 0,
-   "seconds": 3.0
+   "seconds": 1.7
   }
  ],
  "stats": {
-  "events": 235,
-  "food_confirmed": 16,
-  "food_likely": 7,
+  "events": 237,
+  "food_confirmed": 17,
+  "food_likely": 6,
   "forwarded": 3,
   "forwarded_listed": 2,
-  "food_restricted": 15,
-  "seconds": 50.6
+  "food_restricted": 14,
+  "seconds": 30.8
  },
  "events": [
   {
@@ -635,49 +635,6 @@
    "walk_min": 4
   },
   {
-   "id": "e6f562ddb45b",
-   "title": "Events Calendar",
-   "url": "https://hls.harvard.edu/calendar/",
-   "source_id": "suggested",
-   "source_name": "Suggested calendar: HLS",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-11-29T12:00:00-05:00",
-   "end": null,
-   "date": "2026-11-29",
-   "all_day": true,
-   "location": "",
-   "online": false,
-   "host": "",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Showing 0 events for the week starting 11/29/2026 Compact View There are no events today.",
-   "blurb": "",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Harvard Law School",
-   "lat": 42.379106,
-   "lon": -71.119679,
-   "geo_method": "host",
-   "walk_min": 10
-  },
-  {
    "id": "9ebcfd82bee4",
    "title": "Peabody Museum Tours Led by Harvard Students",
    "url": "https://peabody.harvard.edu/groups-and-tours/#tours",
@@ -765,7 +722,7 @@
   },
   {
    "id": "b85474f22eb1",
-   "title": "Harvard University Men’s Ice Hockey vs Boston College",
+   "title": "[W] Harvard University Men’s Ice Hockey vs Boston College",
    "url": "https://events.college.harvard.edu/event/224565-harvard-university-mens-ice-hockey-vs-boston",
    "source_id": "college",
    "source_name": "Harvard College events",
@@ -796,50 +753,7 @@
     "evidence": "Harvard College calendar, no sign it is open to others",
     "basis": "default"
    },
-   "summary": "Harvard University Men’s Ice Hockey vs Boston College TV: ESPN+ Streaming Video: https://gocrim.info/e8o Tickets: https://gocrimson.evenue.net/event/MH26/MH06?utm_source=website&utm_medium=schedule_page&utm_campaign=mih_boston_college URL:https://gocrimson.com/calendar.aspx?game_id=33390&sport_id=13",
-   "blurb": "",
-   "event_page": true,
-   "notes": "",
-   "place_name": "",
-   "lat": null,
-   "lon": null,
-   "geo_method": null,
-   "walk_min": null
-  },
-  {
-   "id": "a86c723f6f6a",
-   "title": "Harvard University Women’s Basketball at Lehigh University",
-   "url": "https://events.college.harvard.edu/event/224566-harvard-university-womens-basketball-vs-christmas",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-11-29T17:00:00-05:00",
-   "end": "2026-11-29T19:00:00-05:00",
-   "date": "2026-11-29",
-   "all_day": false,
-   "location": "Bethlehem, Pa.",
-   "online": false,
-   "host": "Main Calendar",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Harvard College students",
-    "evidence": "Harvard College calendar, no sign it is open to others",
-    "basis": "default"
-   },
-   "summary": "Harvard University Women’s Basketball at Lehigh University URL:https://gocrimson.com/calendar.aspx?game_id=33430&sport_id=25",
+   "summary": "[W] Harvard University Men’s Ice Hockey vs Boston College W 4-3 TV: ESPN+ Streaming Video: https://gocrim.info/e8o Tickets: https://gocrimson.evenue.net/event/MH26/MH06?utm_source=website&utm_medium=schedule_page&utm_campaign=mih_boston_college URL:https://gocrimson.com/calendar.aspx?game_id=33390&sport_id=13",
    "blurb": "",
    "event_page": true,
    "notes": "",
@@ -896,9 +810,9 @@
    "walk_min": 15
   },
   {
-   "id": "612fbadd002d",
-   "title": "Weekly SCR Dinner Table",
-   "url": "https://events.college.harvard.edu/winthrop-house/event/225223-weekly-scr-dinner-table",
+   "id": "a86c723f6f6a",
+   "title": "[L] Harvard University Women’s Basketball at Lehigh University",
+   "url": "https://events.college.harvard.edu/event/224566-harvard-university-womens-basketball-vs-christmas",
    "source_id": "college",
    "source_name": "Harvard College events",
    "also_listed": [],
@@ -906,18 +820,16 @@
    "suggested": null,
    "forwarded": null,
    "start": "2026-11-29T17:00:00-05:00",
-   "end": "2026-11-29T19:30:00-05:00",
+   "end": "2026-11-29T19:00:00-05:00",
    "date": "2026-11-29",
    "all_day": false,
-   "location": "Winthrop DHall",
+   "location": "Bethlehem, Pa.",
    "online": false,
-   "host": "Winthrop House",
+   "host": "Main Calendar",
    "food": {
-    "status": "likely",
-    "types": [
-     "Dinner"
-    ],
-    "evidence": "Weekly SCR Dinner Table"
+    "status": "none",
+    "types": [],
+    "evidence": ""
    },
    "registration": {
     "status": "unknown",
@@ -926,19 +838,19 @@
    },
    "audience": {
     "level": "restricted",
-    "group": "Winthrop House residents",
-    "evidence": "Hosted by Winthrop House",
-    "basis": "inferred"
+    "group": "Harvard College students",
+    "evidence": "Harvard College calendar, no sign it is open to others",
+    "basis": "default"
    },
-   "summary": "Winthrop’s Senior Common Room (SCR) refers to both a physical location and a group of people. The group of people that is Winthrop’s SCR comprises scholars and professionals from a diversity of backgrounds as well as the Resident Tutors, Scholars-in-Residence, and various other Winthrop staff. See…",
-   "blurb": "Winthrop’s Senior Common Room (SCR) refers to both a physical location and a group of people. The group of people that is Winthrop’s SCR comprises scholars and professionals from a diversity of backgrounds as well as the Resident Tutors…",
+   "summary": "[L] Harvard University Women’s Basketball at Lehigh University L 48-61 TV: ESPN+ Streaming Video: https://www.espn.com/watch/player/_/id/9a4c6b70-844b-41d7-afc6-63304ba89e89 URL:https://gocrimson.com/calendar.aspx?game_id=33430&sport_id=25",
+   "blurb": "",
    "event_page": true,
    "notes": "",
-   "place_name": "Winthrop House",
-   "lat": 42.370356,
-   "lon": -71.118646,
-   "geo_method": "host",
-   "walk_min": 15
+   "place_name": "",
+   "lat": null,
+   "lon": null,
+   "geo_method": null,
+   "walk_min": null
   },
   {
    "id": "d9493513ee05",
@@ -1631,6 +1543,49 @@
    "walk_min": 14
   },
   {
+   "id": "64724e4d54df",
+   "title": "Events Calendar",
+   "url": "https://hls.harvard.edu/calendar/",
+   "source_id": "suggested",
+   "source_name": "Suggested calendar: HLS",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-11-30T12:00:00-05:00",
+   "end": null,
+   "date": "2026-11-30",
+   "all_day": true,
+   "location": "",
+   "online": false,
+   "host": "",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Showing 0 events for the week starting 11/30/2026 Compact View There are no events today.",
+   "blurb": "",
+   "event_page": true,
+   "notes": "",
+   "place_name": "Harvard Law School",
+   "lat": 42.379106,
+   "lon": -71.119679,
+   "geo_method": "host",
+   "walk_min": 10
+  },
+  {
    "id": "d0e64a32582e",
    "title": "Japanese Dockworkers and the Politics of International Solidarity, 1950s-1960s",
    "url": "https://us-japan.wcfia.harvard.edu/event/japanese-dockworkers-and-politics-international-solidarity",
@@ -1765,6 +1720,49 @@
    "lon": -71.112151,
    "geo_method": "gazetteer",
    "walk_min": 5
+  },
+  {
+   "id": "5e1efc2ae542",
+   "title": "Is Big Law’s Next Challenger Built on AI? A Conversation with Vector Legal",
+   "url": "https://hls.harvard.edu/events/is-big-laws-next-challenger-built-on-ai-a-conversation-with-vector-legal/",
+   "source_id": "hls",
+   "source_name": "Harvard Law School",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-11-30T12:30:00-05:00",
+   "end": "2026-11-30T13:15:00-05:00",
+   "date": "2026-11-30",
+   "all_day": false,
+   "location": "WCC, 1010 Classroom, Harvard Law School",
+   "online": false,
+   "host": "Harvard Law School Artificial Intelligence Association",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "harvard",
+    "group": "",
+    "evidence": "HLS listing audience: All Harvard",
+    "basis": "listing"
+   },
+   "summary": "Join the Harvard Law Artificial Intelligence Association for a candid conversation with Vector Legal about whether an AI-native law firm can reach the Am Law 100 by 2030, and what that would mean for legal talent, pricing, client service, and the billable-hour model. Add to Calendar November 30, 2026, 12:30 pm - 1:15…",
+   "blurb": "Join the Harvard Law Artificial Intelligence Association for a candid conversation with Vector Legal about whether an AI-native law firm can reach the Am Law 100 by 2030, and what that would mean for legal talent, pricing, client service, and the…",
+   "event_page": true,
+   "notes": "",
+   "place_name": "Wasserstein Hall (WCC), Harvard Law School",
+   "lat": 42.379383,
+   "lon": -71.119421,
+   "geo_method": "gazetteer",
+   "walk_min": 10
   },
   {
    "id": "2cf29ebc5b49",
@@ -3017,6 +3015,52 @@
    "lon": -71.122357,
    "geo_method": "gazetteer",
    "walk_min": 18
+  },
+  {
+   "id": "d18b37c33f34",
+   "title": "Specters of ‘Race War’: Indigenous Confederation, the Federal War of 1899, and the ‘Regeneration’ of Bolivia",
+   "url": "https://us.list-manage.com/WRpxHm6zBw2?e=47fd1b5679&c2id=e16b879dc543fc1e49d6366bda8a5a69",
+   "source_id": "newsletter",
+   "source_name": "Newsletter: DRCLAS Weekly: Indigenous Confederation and Bolivia’s Federal War of 1899",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-01T12:00:00-05:00",
+   "end": null,
+   "date": "2026-12-01",
+   "all_day": false,
+   "location": "",
+   "online": false,
+   "host": "",
+   "food": {
+    "status": "confirmed",
+    "types": [
+     "Lunch"
+    ],
+    "evidence": "Lunch will be provided for in-person attendees",
+    "cue": "strong"
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Specters of ‘Race War’: Indigenous Confederation, the Federal War of 1899, and the ‘Regeneration’ of Bolivia Tuesday, December 1 @ 12 PM EST Hybrid Lunch will be provided for in-person attendees Join us for a conversation with historian Forrest Hylton, DRCLAS Santo Domingo Visiting Scholar, on his current research, an…",
+   "blurb": "Join us for a conversation with historian Forrest Hylton, DRCLAS Santo Domingo Visiting Scholar, on his current research, an ethno-history of land, property rights, partisan sectarianism, state-making, and political violence in the tributary Bolivian…",
+   "event_page": false,
+   "notes": "",
+   "place_name": "CGIS South Building",
+   "lat": 42.375011,
+   "lon": -71.113135,
+   "geo_method": "host",
+   "walk_min": 5
   },
   {
    "id": "5bd0822d7f70",
@@ -4713,6 +4757,49 @@
    "lon": -71.116034,
    "geo_method": "gazetteer",
    "walk_min": 7
+  },
+  {
+   "id": "ec5517c31cd6",
+   "title": "Running Together: Arab Parties and the Boundaries of Electoral Participation in Israel with Adan Ershied",
+   "url": "https://hls.harvard.edu/events/running-together-arab-parties-and-the-boundaries-of-electoral-participation-in-israel-with-adan-ershied/",
+   "source_id": "hls",
+   "source_name": "Harvard Law School",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-02T12:15:00-05:00",
+   "end": "2026-12-02T13:15:00-05:00",
+   "date": "2026-12-02",
+   "all_day": false,
+   "location": "Hauser Hall, 101 Borenstein Meeting Room, Harvard Law School",
+   "online": false,
+   "host": "Harvard Law School",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "likely",
+    "group": "HLS community",
+    "evidence": "Harvard Law School calendar, audience not stated",
+    "basis": "default"
+   },
+   "summary": "Arab-Palestinian citizens and residents make up about a fifth of the population in Israel , yet not all of them can vote in national elections and those who can are represented by parties with very different visions of politics and society. This talk offers an overview of Arab participation in Israeli elections from…",
+   "blurb": "Arab-Palestinian citizens and residents make up about a fifth of the population in Israel , yet not all of them can vote in national elections and those who can are represented by parties with very different visions of politics and society. This talk offers…",
+   "event_page": true,
+   "notes": "",
+   "place_name": "Hauser Hall, Harvard Law School",
+   "lat": 42.37864,
+   "lon": -71.118138,
+   "geo_method": "gazetteer",
+   "walk_min": 8
   },
   {
    "id": "4882306fd3c4",
@@ -10518,13 +10605,6 @@
  "newsletters": [
   {
    "subject": null,
-   "sent": "2026-10-30",
-   "items": 0,
-   "sender": null,
-   "forwarded_by": "Ellen"
-  },
-  {
-   "subject": null,
    "sent": "2026-11-02",
    "items": 0,
    "sender": null,
@@ -10663,6 +10743,12 @@
    "sent": "2026-11-28",
    "items": 0,
    "sender": "Weatherhead Center for International Affairs"
+  },
+  {
+   "subject": "DRCLAS Weekly: Indigenous Confederation and Bolivia’s Federal War of 1899",
+   "sent": "2026-11-29",
+   "items": 1,
+   "sender": "David Rockefeller Center for Latin American Studies"
   }
  ]
 }
