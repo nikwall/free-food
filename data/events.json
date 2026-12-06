@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T13:47:59-05:00",
+ "generated_at": "2026-12-05T19:59:53-05:00",
  "window": {
   "start": "2026-12-05",
   "end": "2026-12-12"
@@ -32,7 +32,7 @@
    "error": null,
    "n_events": 11,
    "n_food": 0,
-   "seconds": 1.7
+   "seconds": 3.1
   },
   {
    "id": "hls",
@@ -42,7 +42,7 @@
    "error": null,
    "n_events": 6,
    "n_food": 2,
-   "seconds": 5.6
+   "seconds": 7.2
   },
   {
    "id": "college",
@@ -52,7 +52,7 @@
    "error": null,
    "n_events": 95,
    "n_food": 13,
-   "seconds": 0.3
+   "seconds": 0.5
   },
   {
    "id": "ash",
@@ -62,7 +62,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 2.2
+   "seconds": 2.4
   },
   {
    "id": "shorenstein",
@@ -72,7 +72,7 @@
    "error": null,
    "n_events": 2,
    "n_food": 0,
-   "seconds": 9.6
+   "seconds": 10.5
   },
   {
    "id": "fairbank",
@@ -82,7 +82,7 @@
    "error": null,
    "n_events": 4,
    "n_food": 0,
-   "seconds": 7.2
+   "seconds": 0.1
   },
   {
    "id": "newsletter",
@@ -92,7 +92,7 @@
    "error": null,
    "n_events": 5,
    "n_food": 2,
-   "seconds": 13.4
+   "seconds": 19.2
   },
   {
    "id": "suggested",
@@ -102,7 +102,7 @@
    "error": null,
    "n_events": 1,
    "n_food": 0,
-   "seconds": 2.5
+   "seconds": 2.7
   }
  ],
  "stats": {
@@ -112,7 +112,7 @@
   "forwarded": 1,
   "forwarded_listed": 1,
   "food_restricted": 15,
-  "seconds": 18.8
+  "seconds": 25.3
  },
  "events": [
   {
@@ -632,49 +632,6 @@
    "lon": -71.114113,
    "geo_method": "gazetteer",
    "walk_min": 7
-  },
-  {
-   "id": "220ce9e45474",
-   "title": "Events Calendar",
-   "url": "https://hls.harvard.edu/calendar/",
-   "source_id": "suggested",
-   "source_name": "Suggested calendar: HLS",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-05T12:00:00-05:00",
-   "end": null,
-   "date": "2026-12-05",
-   "all_day": true,
-   "location": "",
-   "online": false,
-   "host": "",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Showing 0 events for the week starting 12/05/2026 Compact View There are no events today.",
-   "blurb": "",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Harvard Law School",
-   "lat": 42.379106,
-   "lon": -71.119679,
-   "geo_method": "host",
-   "walk_min": 10
   },
   {
    "id": "dd7abbd449e0",
@@ -1693,6 +1650,49 @@
    "lon": -71.116034,
    "geo_method": "gazetteer",
    "walk_min": 7
+  },
+  {
+   "id": "e617b49b1718",
+   "title": "Events Calendar",
+   "url": "https://hls.harvard.edu/calendar/",
+   "source_id": "suggested",
+   "source_name": "Suggested calendar: HLS",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-06T12:00:00-05:00",
+   "end": null,
+   "date": "2026-12-06",
+   "all_day": true,
+   "location": "",
+   "online": false,
+   "host": "",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Showing 0 events for the week starting 12/06/2026 Compact View There are no events today.",
+   "blurb": "",
+   "event_page": true,
+   "notes": "",
+   "place_name": "Harvard Law School",
+   "lat": 42.379106,
+   "lon": -71.119679,
+   "geo_method": "host",
+   "walk_min": 10
   },
   {
    "id": "963778fca9d2",
@@ -6599,9 +6599,9 @@
    "walk_min": 16
   },
   {
-   "id": "05c7e8caa044",
+   "id": "921acff0bf62",
    "title": "Governing for Shared Prosperity",
-   "url": "https://www.hks.harvard.edu/index%2ephp/events/governing-shared-prosperity",
+   "url": "https://www.hks.harvard.edu/events/governing-shared-prosperity",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -6612,18 +6612,18 @@
    "end": "2026-12-09T18:15:00-05:00",
    "date": "2026-12-09",
    "all_day": false,
-   "location": "",
+   "location": "The Malkin Penthouse At Harvard Kennedy School",
    "online": false,
-   "host": "",
+   "host": "Reimagining the Economy",
    "food": {
     "status": "none",
     "types": [],
     "evidence": ""
    },
    "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
+    "status": "required",
+    "evidence": "RSVP link on the event page",
+    "link": "https://hksexeced.tfaforms.net/f/registration?e=a4oPp000001mtG9IAI"
    },
    "audience": {
     "level": "unknown",
@@ -6631,15 +6631,15 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "",
-   "blurb": "",
+   "summary": "A talk by President Illa on shared prosperity, followed by a conversation and Q&A moderated by Dani Rodrik. Salvador Illa, President of the Government of Catalonia, and Professor Dani Rodrik will discuss what shared prosperity means and how it can guide public policy in today’s global context. Illa has served as…",
+   "blurb": "A talk by President Illa on shared prosperity, followed by a conversation and Q&A moderated by Dani Rodrik. Salvador Illa, President of the Government of Catalonia, and Professor Dani Rodrik will discuss what shared prosperity means and how it can guide…",
    "event_page": true,
    "notes": "",
-   "place_name": "Harvard Kennedy School",
-   "lat": 42.371989,
-   "lon": -71.121761,
-   "geo_method": "host",
-   "walk_min": 16
+   "place_name": "Littauer Building, Harvard Kennedy School",
+   "lat": 42.371045,
+   "lon": -71.12209,
+   "geo_method": "gazetteer",
+   "walk_min": 18
   },
   {
    "id": "e93de955aac3",
@@ -9599,13 +9599,6 @@
  ],
  "newsletters": [
   {
-   "subject": null,
-   "sent": "2026-11-04",
-   "items": 0,
-   "sender": null,
-   "forwarded_by": "Ellen"
-  },
-  {
    "subject": "November Newsletter from EVP Meredith Weenick",
    "sent": "2026-11-10",
    "items": 1,
@@ -9697,6 +9690,12 @@
    "sent": "2026-12-04",
    "items": 1,
    "sender": "Harvard University Asia Center"
+  },
+  {
+   "subject": "Weatherhead Events / Week of December 6, 2026",
+   "sent": "2026-12-05",
+   "items": 0,
+   "sender": "Weatherhead Center for International Affairs"
   }
  ]
 }
