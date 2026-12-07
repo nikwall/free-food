@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-06T20:14:45-05:00",
+ "generated_at": "2026-12-07T18:51:26-05:00",
  "window": {
-  "start": "2026-12-06",
-  "end": "2026-12-13"
+  "start": "2026-12-07",
+  "end": "2026-12-14"
  },
  "events_window": {
-  "start": "2026-12-06",
-  "end": "2027-01-02"
+  "start": "2026-12-07",
+  "end": "2027-01-03"
  },
  "home": {
   "name": "Lippmann House (Nieman Foundation)",
@@ -30,9 +30,9 @@
    "homepage": "https://www.hks.harvard.edu/more/events",
    "ok": true,
    "error": null,
-   "n_events": 11,
+   "n_events": 13,
    "n_food": 0,
-   "seconds": 1.5
+   "seconds": 0.3
   },
   {
    "id": "hls",
@@ -40,9 +40,9 @@
    "homepage": "https://hls.harvard.edu/calendar/",
    "ok": true,
    "error": null,
-   "n_events": 6,
+   "n_events": 5,
    "n_food": 2,
-   "seconds": 6.9
+   "seconds": 5.3
   },
   {
    "id": "college",
@@ -50,9 +50,9 @@
    "homepage": "https://events.college.harvard.edu/",
    "ok": true,
    "error": null,
-   "n_events": 83,
-   "n_food": 11,
-   "seconds": 0.3
+   "n_events": 67,
+   "n_food": 10,
+   "seconds": 0.5
   },
   {
    "id": "ash",
@@ -60,9 +60,9 @@
    "homepage": "https://ash.harvard.edu/events/",
    "ok": true,
    "error": null,
-   "n_events": 0,
+   "n_events": 1,
    "n_food": 0,
-   "seconds": 2.1
+   "seconds": 2.8
   },
   {
    "id": "shorenstein",
@@ -72,7 +72,7 @@
    "error": null,
    "n_events": 2,
    "n_food": 0,
-   "seconds": 8.8
+   "seconds": 9.2
   },
   {
    "id": "fairbank",
@@ -82,7 +82,7 @@
    "error": null,
    "n_events": 4,
    "n_food": 0,
-   "seconds": 0.1
+   "seconds": 6.9
   },
   {
    "id": "newsletter",
@@ -90,9 +90,9 @@
    "homepage": "",
    "ok": true,
    "error": null,
-   "n_events": 5,
-   "n_food": 2,
-   "seconds": 10.6
+   "n_events": 7,
+   "n_food": 3,
+   "seconds": 16.3
   },
   {
    "id": "suggested",
@@ -102,1307 +102,19 @@
    "error": null,
    "n_events": 1,
    "n_food": 0,
-   "seconds": 2.8
+   "seconds": 2.0
   }
  ],
  "stats": {
-  "events": 210,
-  "food_confirmed": 13,
+  "events": 202,
+  "food_confirmed": 12,
   "food_likely": 3,
   "forwarded": 1,
   "forwarded_listed": 1,
-  "food_restricted": 13,
-  "seconds": 15.3
+  "food_restricted": 12,
+  "seconds": 21.7
  },
  "events": [
-  {
-   "id": "977d18244425",
-   "title": "Calling All Harvard Student Founders: Apply for the 2027 President’s Innovation Challenge today!",
-   "url": "https://events.college.harvard.edu/event/225974-calling-all-harvard-student-founders-apply-for-the",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T00:00:00-05:00",
-   "end": null,
-   "date": "2026-12-06",
-   "all_day": true,
-   "location": "Harvard Innovation Lan",
-   "online": false,
-   "host": "Harvard Innovation Labs",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "required",
-    "evidence": "👉 Learn more and sign up here: https://innovationlabs.harvard.edu/presidents-innovation-challenge",
-    "link": ""
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Harvard College students",
-    "evidence": "Harvard College calendar, no sign it is open to others",
-    "basis": "default"
-   },
-   "summary": "The Harvard Innovation Labs is inviting student founders from across all 13 Harvard schools — who are tackling problems they cannot ignore and building futures they believe should exist — to apply for this year’s Harvard President’s Innovation Challenge. This year’s theme, Unprompted, celebrates people who move ideas…",
-   "blurb": "The Harvard Innovation Labs is inviting student founders from across all 13 Harvard schools — who are tackling problems they cannot ignore and building futures they believe should exist — to apply for this year’s Harvard President’s Innovation Challenge. This…",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Harvard Innovation Labs (Allston)",
-   "lat": 42.363608,
-   "lon": -71.125793,
-   "geo_method": "host",
-   "walk_min": 31
-  },
-  {
-   "id": "d77da49c8ddf",
-   "title": "Circle Mirror Transformation",
-   "url": "https://events.college.harvard.edu/ofa/event/226516-circle-mirror-transformation",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T00:00:00-05:00",
-   "end": null,
-   "date": "2026-12-06",
-   "all_day": true,
-   "location": "",
-   "online": false,
-   "host": "Office for the Arts",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Harvard College students",
-    "evidence": "Harvard College calendar, no sign it is open to others",
-    "basis": "default"
-   },
-   "summary": "Annie Baker’s Circle Mirror Transformation follows five participants in an acting class at a Vermont community center. Through a series of increasingly revealing acting exercises, Marty, James, Lauren, Theresa, and Schultz come to better understand themselves and each other. As old relationships start to decay and new…",
-   "blurb": "Annie Baker’s Circle Mirror Transformation follows five participants in an acting class at a Vermont community center. Through a series of increasingly revealing acting exercises, Marty, James, Lauren, Theresa, and Schultz come to better understand themselves…",
-   "event_page": true,
-   "notes": "",
-   "place_name": "",
-   "lat": null,
-   "lon": null,
-   "geo_method": null,
-   "walk_min": null
-  },
-  {
-   "id": "4f74d001ff3d",
-   "title": "Yule Ball",
-   "url": "https://soco.college.harvard.edu/rsvp?id=383140",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T00:00:00-05:00",
-   "end": null,
-   "date": "2026-12-06",
-   "all_day": true,
-   "location": "SoCo",
-   "online": false,
-   "host": "Dean of Students Office",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "required",
-    "evidence": "Registration link on the event page",
-    "link": "https://soco.college.harvard.edu/rsvp?id=383140"
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Harvard College students",
-    "evidence": "Harvard College calendar, no sign it is open to others",
-    "basis": "default"
-   },
-   "summary": "Lowell’s annual winter formal dance, in Lowell DHall — Event Details: https://soco.college.harvard.edu/rsvp?id=383140",
-   "blurb": "",
-   "event_page": true,
-   "notes": "",
-   "place_name": "",
-   "lat": null,
-   "lon": null,
-   "geo_method": null,
-   "walk_min": null
-  },
-  {
-   "id": "9a2e3b6c0230",
-   "title": "Au: Origins Unearthed",
-   "url": "https://www.hmnh.harvard.edu/au-origins-unearthed",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T09:00:00-05:00",
-   "end": "2026-12-06T17:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Harvard Museum of Natural History, 26 Oxford St., Cambridge",
-   "online": false,
-   "host": "Harvard Museums of Science & Culture",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Au: Origins Unearthed is a new Exhibit Spotlight in the Earth & Planetary Sciences Gallery that follows gold from the geological forces that formed it, through the scientific research that decodes its origins, to the studios of six visionary jewelers working today. At its scientific core, the spotlight draws on…",
-   "blurb": "Au: Origins Unearthed is a new Exhibit Spotlight in the Earth & Planetary Sciences Gallery that follows gold from the geological forces that formed it, through the scientific research that decodes its origins, to the studios of six visionary jewelers working…",
-   "event_page": true,
-   "notes": "Cost: $20 | Harvard Key required: No",
-   "place_name": "Harvard Museum of Natural History",
-   "lat": 42.378466,
-   "lon": -71.115646,
-   "geo_method": "gazetteer",
-   "walk_min": 5
-  },
-  {
-   "id": "6a3e3dd4e621",
-   "title": "Collecting Wonders: Tomorrow’s Discoveries",
-   "url": "https://www.hmnh.harvard.edu/collecting-wonders",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T09:00:00-05:00",
-   "end": "2026-12-06T17:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Harvard Museum of Natural History, 26 Oxford St., Cambridge",
-   "online": false,
-   "host": "Harvard Museum of Natural History",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "When you imagine a museum, you might picture cases of artifacts. But the objects on display at the Harvard Museum of Natural History are a tiny percentage of the total collections. Behind the scenes, experts care for 26 million specimens. These objects form the basis for studying life on Earth. They are records of the…",
-   "blurb": "When you imagine a museum, you might picture cases of artifacts. But the objects on display at the Harvard Museum of Natural History are a tiny percentage of the total collections. Behind the scenes, experts care for 26 million specimens. These objects form…",
-   "event_page": true,
-   "notes": "Cost: Regular museum admission rates apply | Harvard Key required: No",
-   "place_name": "Harvard Museum of Natural History",
-   "lat": 42.378466,
-   "lon": -71.115646,
-   "geo_method": "gazetteer",
-   "walk_min": 5
-  },
-  {
-   "id": "a37cb7e47f09",
-   "title": "From Iran: A Visual Testimony",
-   "url": "https://peabody.harvard.edu/iran-visual-testimony",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T09:00:00-05:00",
-   "end": "2026-12-06T17:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Peabody Museum of Archaeology & Ethnology, 11 Divinity Ave., Cambridge",
-   "online": false,
-   "host": "Harvard Museum of Science & Culture",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Created over the course of fourteen years, Azadeh Akhlaghi’s project stages and photographs pivotal moments from Iran’s tumultuous twentieth-century history. Drawing on meticulous archival research and her background in cinema, she casts professional and nonprofessional actors and photographs each scene from multiple…",
-   "blurb": "Created over the course of fourteen years, Azadeh Akhlaghi’s project stages and photographs pivotal moments from Iran’s tumultuous twentieth-century history. Drawing on meticulous archival research and her background in cinema, she casts professional and…",
-   "event_page": true,
-   "notes": "Cost: Regular admission applies | Harvard Key required: No",
-   "place_name": "Peabody Museum",
-   "lat": 42.378214,
-   "lon": -71.114928,
-   "geo_method": "gazetteer",
-   "walk_min": 4
-  },
-  {
-   "id": "892da9c0fc0f",
-   "title": "Pop Quiz: 1776",
-   "url": "https://hmsc.harvard.edu/visit/",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T09:00:00-05:00",
-   "end": "2026-12-06T17:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Harvard Museum of Natural History, 26 Oxford St., Cambridge",
-   "online": false,
-   "host": "Harvard Museum of Natural History",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Step back into the 18th century and put your detective skills to the test! Pop Quiz: 1776 takes you on a four-museum adventure to uncover surprising ways that life at Harvard was both similar to and — or different from — today. Would Harvard students in 1776 have known about the things we see and do today? Take a…",
-   "blurb": "Step back into the 18th century and put your detective skills to the test! Pop Quiz: 1776 takes you on a four-museum adventure to uncover surprising ways that life at Harvard was both similar to and — or different from — today. Would Harvard students in 1776…",
-   "event_page": true,
-   "notes": "Cost: Regular museum admission rates apply | Harvard Key required: No",
-   "place_name": "Harvard Museum of Natural History",
-   "lat": 42.378466,
-   "lon": -71.115646,
-   "geo_method": "gazetteer",
-   "walk_min": 5
-  },
-  {
-   "id": "42518dc72e41",
-   "title": "Rubies",
-   "url": "https://www.hmnh.harvard.edu/rubies",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T09:00:00-05:00",
-   "end": "2026-12-06T17:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Harvard Museum of Natural History, 26 Oxford St., Cambridge",
-   "online": false,
-   "host": "Harvard Museums of Science & Culture Harvard Museum of Natural History",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Rubies is a new, intimate collection of stunning minerals, gemstones, and jewelry on display in the Earth & Planetary Sciences Gallery. Ruby, the red variety of the mineral corundum, owes its vibrant color to trace amounts of chromium in its crystal structure. This element also gives many rubies a striking…",
-   "blurb": "Rubies is a new, intimate collection of stunning minerals, gemstones, and jewelry on display in the Earth & Planetary Sciences Gallery. Ruby, the red variety of the mineral corundum, owes its vibrant color to trace amounts of chromium in its crystal structure.",
-   "event_page": true,
-   "notes": "Cost: Regular museum admission rates apply | Harvard Key required: No",
-   "place_name": "Harvard Museum of Natural History",
-   "lat": 42.378466,
-   "lon": -71.115646,
-   "geo_method": "gazetteer",
-   "walk_min": 5
-  },
-  {
-   "id": "54171ebc95bb",
-   "title": "The Way We Never Were: The American Professional Photographers Collection",
-   "url": "https://harvardartmuseums.org/exhibitions/6622/the-way-we-never-were-the-american-professional-photographers-collection?utm_source=gazette&utm_medium=listing&utm_campaign=APPC&utm_id=The+Way+We+Never+Were%3A+The+American+Professional+Photographers+Collec",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T10:00:00-05:00",
-   "end": "2026-12-06T10:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Harvard Art Museums, 32 Quincy St., Cambridge",
-   "online": false,
-   "host": "Harvard Art Museums",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Life in the United States after World War II is often remembered as a time of prosperity, stability, and ease. The Way We Never Were examines the role that professional photography played in shaping this familiar image. Photographers working on commission for private clients, businesses, and civic organizations…",
-   "blurb": "Life in the United States after World War II is often remembered as a time of prosperity, stability, and ease. The Way We Never Were examines the role that professional photography played in shaping this familiar image. Photographers working on commission for…",
-   "event_page": true,
-   "notes": "Cost: Free admission | Harvard Key required: No",
-   "place_name": "Harvard Art Museums",
-   "lat": 42.374099,
-   "lon": -71.114113,
-   "geo_method": "gazetteer",
-   "walk_min": 7
-  },
-  {
-   "id": "2dba19f8f7b6",
-   "title": "Winter Family Holiday Crafts",
-   "url": "https://hls.harvard.edu/events/winter-family-holiday-crafts/",
-   "source_id": "hls",
-   "source_name": "Harvard Law School",
-   "also_listed": [
-    {
-     "source_name": "Harvard College events",
-     "url": "https://events.college.harvard.edu/dunster-house/event/223968-hoco-winter-wonderland-holiday-photo"
-    }
-   ],
-   "aliases": [
-    "39da0b857e65"
-   ],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T10:00:00-05:00",
-   "end": "2026-12-06T12:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Lehman Hall, Harvard Law School",
-   "online": false,
-   "host": "Harvard Law School",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "required",
-    "evidence": "Registration link on the event page",
-    "link": "https://engage.gsas.harvard.edu/w/_/_/events/aGFydmFyZGdzYXM6RXZlbnQ6Mzc1NzAx"
-   },
-   "audience": {
-    "level": "harvard",
-    "group": "",
-    "evidence": "HLS listing audience: All Harvard Students",
-    "basis": "listing"
-   },
-   "summary": "Join the Student Center Fellows & the Harvard Griffin GSAS Student-Parents Group for a festive morning of free holiday crafts and refreshments! Celebrate the season and connect with other student-parents and Harvard families over crafts and treats for children of all ages. Dress your kids for crafts—things may get a…",
-   "blurb": "Join the Student Center Fellows & the Harvard Griffin GSAS Student-Parents Group for a festive morning of free holiday crafts and refreshments! Celebrate the season and connect with other student-parents and Harvard families over crafts and treats for…",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Harvard Law School",
-   "lat": 42.379106,
-   "lon": -71.119679,
-   "geo_method": "gazetteer",
-   "walk_min": 10
-  },
-  {
-   "id": "a58aa42912cd",
-   "title": "Measurement on the Color Line: Scientific Instruments and the Making of Human Categories",
-   "url": "https://chsi.harvard.edu/measurement-color-line-scientific-instruments-and-making-human-categories",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T11:00:00-05:00",
-   "end": "2026-12-06T16:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Collection of Historical Scientific Instruments, Special Exhibitions Gallery, 1 Oxford St., Cambridge",
-   "online": false,
-   "host": "Harvard Museums of Science & Culture",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Everyone thinks they know what race is—but do they?\" Measurement on the Color Line traces how present-day ideas of race were shaped by scientific, biological, anthropological, and medical practices from the eighteenth century to today. The exhibition examines how scientific instruments, measurement, and data have been…",
-   "blurb": "Everyone thinks they know what race is—but do they?\" Measurement on the Color Line traces how present-day ideas of race were shaped by scientific, biological, anthropological, and medical practices from the eighteenth century to today. The exhibition examines…",
-   "event_page": true,
-   "notes": "Cost: Free | Harvard Key required: No",
-   "place_name": "Science Center",
-   "lat": 42.376491,
-   "lon": -71.117051,
-   "geo_method": "gazetteer",
-   "walk_min": 7
-  },
-  {
-   "id": "f3d46e16c39f",
-   "title": "Peabody Museum Tours Led by Harvard Students",
-   "url": "https://peabody.harvard.edu/groups-and-tours/#tours",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T11:00:00-05:00",
-   "end": "2026-12-06T11:45:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Peabody Museum of Archaeology & Ethnology, 11 Divinity Avenue, Cambridge, 02138",
-   "online": false,
-   "host": "The Harvard Museums of Science & Culture",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "none",
-    "evidence": "Visitors may drop in at the scheduled times.",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Harvard student guides connect visitors with the research, teaching, and Indigenous engagement surrounding the cultural heritage in the museum’s care. How do items come to the museum? Who studies them? How are they cared for? How do they return home? Visitors may drop in at the scheduled times. No reservation is…",
-   "blurb": "Harvard student guides connect visitors with the research, teaching, and Indigenous engagement surrounding the cultural heritage in the museum’s care. How do items come to the museum? Visitors may drop in at the scheduled times. Tours meet in the lobby and…",
-   "event_page": true,
-   "notes": "Cost: Regular museum admission rates apply. | Harvard Key required: No",
-   "place_name": "Peabody Museum",
-   "lat": 42.378214,
-   "lon": -71.114928,
-   "geo_method": "gazetteer",
-   "walk_min": 4
-  },
-  {
-   "id": "1932ceb9f910",
-   "title": "Second Sunday of Advent",
-   "url": "https://memorialchurch.harvard.edu/event/second-sunday-advent-2",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T11:00:00-05:00",
-   "end": "2026-12-06T12:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "The Memorial Church of Harvard University, One Harvard Yard, Cambridge",
-   "online": false,
-   "host": "The Memorial Church of Harvard University",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "The Memorial Church of Harvard University, part of Harvard's vibrant interfaith network, is an interdenominational Protestant church in the midst of Harvard Yard that serves as a place of spiritual refuge for the entire community. Services in the Memorial Church Sanctuary are live-streamed on YouTube and broadcast…",
-   "blurb": "The Memorial Church of Harvard University, part of Harvard's vibrant interfaith network, is an interdenominational Protestant church in the midst of Harvard Yard that serves as a place of spiritual refuge for the entire community. Services in the Memorial…",
-   "event_page": true,
-   "notes": "Cost: Free and open to the public | Harvard Key required: No",
-   "place_name": "Memorial Church",
-   "lat": 42.374917,
-   "lon": -71.116034,
-   "geo_method": "gazetteer",
-   "walk_min": 7
-  },
-  {
-   "id": "e617b49b1718",
-   "title": "Events Calendar",
-   "url": "https://hls.harvard.edu/calendar/",
-   "source_id": "suggested",
-   "source_name": "Suggested calendar: HLS",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T12:00:00-05:00",
-   "end": null,
-   "date": "2026-12-06",
-   "all_day": true,
-   "location": "",
-   "online": false,
-   "host": "",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "December 6 Sunday • 1 event Winter Family Holiday Crafts 10:00 am - 12:00 pm Join the Student Center Fellows & the Harvard Griffin GSAS Student-Parents Group for a festive morning of free holiday crafts and refreshments! Celebrate the season and connect with other student-parents and Harvard families over crafts and…",
-   "blurb": "Join the Student Center Fellows & the Harvard Griffin GSAS Student-Parents Group for a festive morning of free holiday crafts and refreshments! Celebrate the season and connect with other student-parents and Harvard families over crafts and treats for…",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Harvard Law School",
-   "lat": 42.379106,
-   "lon": -71.119679,
-   "geo_method": "host",
-   "walk_min": 10
-  },
-  {
-   "id": "963778fca9d2",
-   "title": "[L] Harvard University Women’s Squash vs Virginia",
-   "url": "https://events.college.harvard.edu/event/224548-harvard-university-womens-squash-vs-virginia",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [
-    "cc7dbbc71e46"
-   ],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T12:00:00-05:00",
-   "end": "2026-12-06T15:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Cambridge, MA",
-   "online": false,
-   "host": "Main Calendar",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Harvard College students",
-    "evidence": "Harvard College calendar, no sign it is open to others",
-    "basis": "default"
-   },
-   "summary": "[L] Harvard University Women’s Squash vs Virginia L 2-7 Streaming Video: https://www.youtube.com/@HarvardCrimson/streams URL:https://gocrimson.com/calendar.aspx?game_id=33551&sport_id=36",
-   "blurb": "",
-   "event_page": true,
-   "notes": "",
-   "place_name": "",
-   "lat": null,
-   "lon": null,
-   "geo_method": null,
-   "walk_min": null
-  },
-  {
-   "id": "017a015fbaed",
-   "title": "HARMONY Mentoring Winter Recital",
-   "url": "https://soco.college.harvard.edu/rsvp?id=383405",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T13:00:00-05:00",
-   "end": "2026-12-06T15:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "SoCo",
-   "online": false,
-   "host": "Dean of Students Office",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "required",
-    "evidence": "Registration link on the event page",
-    "link": "https://soco.college.harvard.edu/rsvp?id=383405"
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Harvard College students",
-    "evidence": "Harvard College calendar, no sign it is open to others",
-    "basis": "default"
-   },
-   "summary": "End-of-semester recital for 30-50 kids and their families as part of volunteer music program — Event Details: https://soco.college.harvard.edu/rsvp?id=383405",
-   "blurb": "End-of-semester recital for 30-50 kids and their families as part of volunteer music program",
-   "event_page": true,
-   "notes": "",
-   "place_name": "",
-   "lat": null,
-   "lon": null,
-   "geo_method": null,
-   "walk_min": null
-  },
-  {
-   "id": "853db2ef6b16",
-   "title": "Tech Agnostic: a Humanist Chaplain's Travels in the Religion of Jensen, Elon, and Dario",
-   "url": "https://www.meetup.com/harvardhumanist/events/317645900",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T13:00:00-05:00",
-   "end": "2026-12-06T15:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Phillips Brooks House, Harvard Yard, 1 Harvard St., Cambridge",
-   "online": false,
-   "host": "Humanist Chaplaincy at Harvard and MIT",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "required",
-    "evidence": "Registration link on the event page",
-    "link": "https://www.meetup.com/greaterbostonhumanists/events/317371024"
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Today's technology has overtaken religion as the chief influence on twenty-first century life and community. In Tech Agnostic, Harvard and MIT's chaplain Greg Epstein explores what it means to be a critical thinker with respect to this new faith. Now that the rapid growth of AI, and the seductive sheen of 'tech,' is…",
-   "blurb": "Today's technology has overtaken religion as the chief influence on twenty-first century life and community. In Tech Agnostic, Harvard and MIT's chaplain Greg Epstein explores what it means to be a critical thinker with respect to this new faith. Now that the…",
-   "event_page": true,
-   "notes": "Cost: Free | Harvard Key required: No",
-   "place_name": "Phillips Brooks House",
-   "lat": 42.375654,
-   "lon": -71.117933,
-   "geo_method": "gazetteer",
-   "walk_min": 8
-  },
-  {
-   "id": "1c64bb41afaa",
-   "title": "According to Chance",
-   "url": "https://news.harvard.edu/gazette/harvard-events/events-calendar/?trumbaEmbed=view%3Devent%26eventid%3D213625249",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [
-    {
-     "source_name": "Harvard College events",
-     "url": "https://events.college.harvard.edu/ofa/event/226398-the-office-for-the-arts-and-harvard-radcliffe"
-    }
-   ],
-   "aliases": [
-    "5a210d0cbb4d"
-   ],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T14:00:00-05:00",
-   "end": "2026-12-06T14:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Agassiz Theater, Radcliffe Yard, Cambridge",
-   "online": false,
-   "host": "The Office for the Arts and Harvard-Radcliffe Dramatic Club",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "required",
-    "evidence": "Registration link on the event page",
-    "link": "https://boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=hrdc-according-to-chance"
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Contrasting the random with the choreographed, the spectacle with the expected, According to Chance challenges the audience to be part of the experiment. Running for 4 performances.",
-   "blurb": "Contrasting the random with the choreographed, the spectacle with the expected, According to Chance challenges the audience to be part of the experiment. What can form when we allow happenstance to take over? When we are forced to break out of old habits? And…",
-   "event_page": true,
-   "notes": "Cost: General Admission: $15 Harvard ID Holders: $10 | Harvard Key required: No",
-   "place_name": "Knafel Center, Radcliffe Yard",
-   "lat": 42.376246,
-   "lon": -71.122781,
-   "geo_method": "gazetteer",
-   "walk_min": 14
-  },
-  {
-   "id": "9abf11f635c1",
-   "title": "Peabody Museum Tours Led by Harvard Students",
-   "url": "https://peabody.harvard.edu/groups-and-tours/#tours",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T14:00:00-05:00",
-   "end": "2026-12-06T14:45:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Peabody Museum of Archaeology & Ethnology, 11 Divinity Ave, Cambridge",
-   "online": false,
-   "host": "The Harvard Museums of Science & Culture",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "none",
-    "evidence": "Visitors may drop in at the scheduled times.",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Harvard student guides connect visitors with the research, teaching, and Indigenous engagement surrounding the cultural heritage in the museum’s care. How do items come to the museum? Who studies them? How are they cared for? How do they return home? Visitors may drop in at the scheduled times. No reservation is…",
-   "blurb": "Harvard student guides connect visitors with the research, teaching, and Indigenous engagement surrounding the cultural heritage in the museum’s care. How do items come to the museum? Visitors may drop in at the scheduled times. Tours meet in the lobby and…",
-   "event_page": true,
-   "notes": "Cost: Regular museum admission rates apply | Harvard Key required: No",
-   "place_name": "Peabody Museum",
-   "lat": 42.378214,
-   "lon": -71.114928,
-   "geo_method": "gazetteer",
-   "walk_min": 4
-  },
-  {
-   "id": "90d30b4edd4a",
-   "title": "Winthrop Cafe",
-   "url": "https://events.college.harvard.edu/winthrop-house/event/226517-winthrop-cafe",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T14:00:00-05:00",
-   "end": "2026-12-06T15:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Winthrop Grille",
-   "online": false,
-   "host": "Winthrop House",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Winthrop House residents",
-    "evidence": "Hosted by Winthrop House",
-    "basis": "inferred"
-   },
-   "summary": "Final Winthrop Cafe for the semester! We’ll have a slime making station, a coloring book station, and a letter station to write a note to your favorite professor or TF. Peppermint mochas, pumpkin spice matcha lattes, and gingerbread chai lattes; all iced or hot with oat milk and decaf options.",
-   "blurb": "Final Winthrop Cafe for the semester! We’ll have a slime making station, a coloring book station, and a letter station to write a note to your favorite professor or TF. Peppermint mochas, pumpkin spice matcha lattes, and gingerbread chai lattes; all iced or…",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Winthrop House",
-   "lat": 42.370356,
-   "lon": -71.118646,
-   "geo_method": "host",
-   "walk_min": 15
-  },
-  {
-   "id": "773159b2b03f",
-   "title": "Dance in Public",
-   "url": "https://events.college.harvard.edu/ofa/event/223329-dance-in-public",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [
-    {
-     "source_name": "Harvard Gazette calendar",
-     "url": "https://news.harvard.edu/gazette/harvard-events/events-calendar/?trumbaEmbed=view%3Devent%26eventid%3D213121862"
-    }
-   ],
-   "aliases": [
-    "899704062d91"
-   ],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T15:00:00-05:00",
-   "end": "2026-12-06T15:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Richard A. and Susan F. Smith Campus Center",
-   "online": false,
-   "host": "Office for the Arts Dance Program",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "none",
-    "evidence": "Each individual lab session is open to Harvard student drop-in participation.",
-    "link": ""
-   },
-   "audience": {
-    "level": "likely",
-    "group": "Harvard student drop-in participation",
-    "evidence": "Each individual lab session is open to Harvard student drop-in participation.",
-    "basis": "text"
-   },
-   "summary": "Join the Dance in Public Undergraduate Research Fellows who will be investigating and activating sites throughout the academic year, exploring themes in design and architecture, civic engagement, creative research, and public life. Each individual lab session is open to Harvard student drop-in participation. REGISTER…",
-   "blurb": "who will be investigating and activating sites throughout the academic year, exploring themes in design and architecture, civic engagement, creative research, and public life. Each individual lab session is open to Harvard student drop-in participation. Visit…",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Richard A. and Susan F. Smith Campus Center",
-   "lat": 42.372951,
-   "lon": -71.118484,
-   "geo_method": "source",
-   "walk_min": 12
-  },
-  {
-   "id": "f7d0ee9a5502",
-   "title": "Harvard Women’s Ice Hockey Club vs. Bentley",
-   "url": "https://soco.college.harvard.edu/rsvp?id=383501",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T16:00:00-05:00",
-   "end": "2026-12-06T18:30:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "SoCo",
-   "online": false,
-   "host": "Dean of Students Office",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "required",
-    "evidence": "Registration link on the event page",
-    "link": "https://soco.college.harvard.edu/rsvp?id=383501"
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Harvard College students",
-    "evidence": "Harvard College calendar, no sign it is open to others",
-    "basis": "default"
-   },
-   "summary": "Women’s club hockey game vs Bentley — Event Details: https://soco.college.harvard.edu/rsvp?id=383501",
-   "blurb": "",
-   "event_page": true,
-   "notes": "",
-   "place_name": "",
-   "lat": null,
-   "lon": null,
-   "geo_method": null,
-   "walk_min": null
-  },
-  {
-   "id": "9a371ac99353",
-   "title": "Weekly SCR Dinner Table",
-   "url": "https://events.college.harvard.edu/winthrop-house/event/225224-weekly-scr-dinner-table",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T17:00:00-05:00",
-   "end": "2026-12-06T19:30:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Winthrop DHall",
-   "online": false,
-   "host": "Winthrop House",
-   "food": {
-    "status": "likely",
-    "types": [
-     "Dinner"
-    ],
-    "evidence": "Weekly SCR Dinner Table"
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Winthrop House residents",
-    "evidence": "Hosted by Winthrop House",
-    "basis": "inferred"
-   },
-   "summary": "Winthrop’s Senior Common Room (SCR) refers to both a physical location and a group of people. The group of people that is Winthrop’s SCR comprises scholars and professionals from a diversity of backgrounds as well as the Resident Tutors, Scholars-in-Residence, and various other Winthrop staff. See…",
-   "blurb": "Winthrop’s Senior Common Room (SCR) refers to both a physical location and a group of people. The group of people that is Winthrop’s SCR comprises scholars and professionals from a diversity of backgrounds as well as the Resident Tutors…",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Winthrop House",
-   "lat": 42.370356,
-   "lon": -71.118646,
-   "geo_method": "host",
-   "walk_min": 15
-  },
-  {
-   "id": "02a8b87a9b90",
-   "title": "Music 189r: Chamber Music Performance Final Concert #1",
-   "url": "https://events.college.harvard.edu/event/226312-music-189r-chamber-music-performance-final-concert",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T19:00:00-05:00",
-   "end": null,
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "John Knowles Paine Concert Hall",
-   "online": false,
-   "host": "Department of Music",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Harvard College students",
-    "evidence": "Harvard College calendar, no sign it is open to others",
-    "basis": "default"
-   },
-   "summary": "Join students of Music 189: Chamber Music Performance for their final concert of works by Arensky, Brahms, and Rota.",
-   "blurb": "Join students of Music 189: Chamber Music Performance for their final concert of works by Arensky, Brahms, and Rota.",
-   "event_page": true,
-   "notes": "",
-   "place_name": "",
-   "lat": null,
-   "lon": null,
-   "geo_method": null,
-   "walk_min": null
-  },
-  {
-   "id": "2f6b5986233b",
-   "title": "HarBird MOVIE NIGHT! Listers: A Glimpse Into Extreme Birdwatching",
-   "url": "https://soco.college.harvard.edu/rsvp?id=383434",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T20:00:00-05:00",
-   "end": "2026-12-06T22:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "SoCo",
-   "online": false,
-   "host": "Dean of Students Office",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "required",
-    "evidence": "Registration link on the event page",
-    "link": "https://soco.college.harvard.edu/rsvp?id=383434"
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Harvard College students",
-    "evidence": "Harvard College calendar, no sign it is open to others",
-    "basis": "default"
-   },
-   "summary": "We will be watching another bird movie this year: Listers, a new comedic documentary about the birding world. Join us for a fun time and to learn more about birders and the birding community. — Event Details: https://soco.college.harvard.edu/rsvp?id=383434",
-   "blurb": "We will be watching another bird movie this year: Listers, a new comedic documentary about the birding world.",
-   "event_page": true,
-   "notes": "",
-   "place_name": "",
-   "lat": null,
-   "lon": null,
-   "geo_method": null,
-   "walk_min": null
-  },
-  {
-   "id": "160f92c589b9",
-   "title": "Harvard Undergraduate Asian American Dance Troupe presents Horizon 2026",
-   "url": "https://news.harvard.edu/gazette/harvard-events/events-calendar/?trumbaEmbed=view%3Devent%26eventid%3D213121863",
-   "source_id": "gazette",
-   "source_name": "Harvard Gazette calendar",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T20:00:00-05:00",
-   "end": "2026-12-06T20:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Lowell Lecture Hall, 17 Kirkland St., Cambridge",
-   "online": false,
-   "host": "Harvard Undergraduate Asian American Dance Troupe",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "required",
-    "evidence": "Registration link on the event page",
-    "link": "https://boxoffice.harvard.edu/Online/default.asp?BOparam::WScontent::loadArticle::permalink=asian-american-dance-troupe"
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "undergraduates",
-    "evidence": "Title mentions “Undergraduate”",
-    "basis": "inferred"
-   },
-   "summary": "A celebration of Asian traditional and contemporary culture through dance and music, Horizon cements itself as a mainstay in the Harvard dance and arts scene. Running for 3 performances.",
-   "blurb": "A celebration of Asian traditional and contemporary culture through dance and music, Horizon cements itself as a mainstay in the Harvard dance and arts scene.",
-   "event_page": true,
-   "notes": "Cost: General Admission: $17 Harvard Student: $14 VIP (GA): $23 VIP (Harvard Student): $17 | Harvard Key required: No",
-   "place_name": "Lowell Lecture Hall",
-   "lat": 42.376679,
-   "lon": -71.115465,
-   "geo_method": "gazetteer",
-   "walk_min": 5
-  },
-  {
-   "id": "307f096c75f8",
-   "title": "Eliot and Winthrop House Winter Formal",
-   "url": "https://soco.college.harvard.edu/rsvp?id=383371",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T21:30:00-05:00",
-   "end": "2026-12-07T01:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "SoCo",
-   "online": false,
-   "host": "Dean of Students Office",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "required",
-    "evidence": "Registration link on the event page",
-    "link": "https://soco.college.harvard.edu/rsvp?id=383371"
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Winthrop House residents",
-    "evidence": "Hosted by Winthrop House",
-    "basis": "inferred"
-   },
-   "summary": "Join Eliot and Winthrop House for our annual Winter Formal. A night of elegance, dancing, and fun! — Event Details: https://soco.college.harvard.edu/rsvp?id=383371",
-   "blurb": "Join Eliot and Winthrop House for our annual Winter Formal. A night of elegance, dancing, and fun!",
-   "event_page": true,
-   "notes": "",
-   "place_name": "",
-   "lat": null,
-   "lon": null,
-   "geo_method": null,
-   "walk_min": null
-  },
-  {
-   "id": "b03367086d53",
-   "title": "Formal!",
-   "url": "https://events.college.harvard.edu/winthrop-house/event/225795-formal",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [
-    "ce0bfc320a59"
-   ],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T21:30:00-05:00",
-   "end": "2026-12-07T01:00:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "The Grand",
-   "online": false,
-   "host": "Winthrop House",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "required",
-    "evidence": "Registration link on the event page",
-    "link": "https://soco.college.harvard.edu/rsvp?id=383479"
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Winthrop House residents",
-    "evidence": "Hosted by Winthrop House",
-    "basis": "inferred"
-   },
-   "summary": "Join us for a night of fun, festivities, and community! Your ticket includes transportation to and from the venue, snacks, and a drink ticket for those 21+ Get your tickets here: https://winthrop.harvard/edu/formal-tx",
-   "blurb": "Join us for a night of fun, festivities, and community! Your ticket includes transportation to and from the venue, snacks, and a drink ticket for those 21+",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Winthrop House",
-   "lat": 42.370356,
-   "lon": -71.118646,
-   "geo_method": "host",
-   "walk_min": 15
-  },
-  {
-   "id": "1f49d9a116d0",
-   "title": "Nutcracker: Adams House Winter Formal 2026",
-   "url": "https://soco.college.harvard.edu/rsvp?id=383369",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [
-    {
-     "source_name": "Harvard Gazette calendar",
-     "url": "https://news.harvard.edu/gazette/harvard-events/events-calendar/?trumbaEmbed=view%3Devent%26eventid%3D214378120"
-    }
-   ],
-   "aliases": [
-    "8de783d8dab6",
-    "b6cf575f4356",
-    "c48a6af45cdf"
-   ],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-06T21:30:00-05:00",
-   "end": "2026-12-06T23:30:00-05:00",
-   "date": "2026-12-06",
-   "all_day": false,
-   "location": "Lowell Lecture Hall, 17 Kirkland St., Cambridge",
-   "online": false,
-   "host": "Dean of Students Office",
-   "food": {
-    "status": "confirmed",
-    "types": [
-     "Reception",
-     "Snacks",
-     "Sweets"
-    ],
-    "evidence": "Food Provided (charcuterie spread, finger food / hors d’oeuvres, cakes, fruit cups.",
-    "cue": "strong"
-   },
-   "registration": {
-    "status": "required",
-    "evidence": "Registration link on the event page",
-    "link": "https://soco.college.harvard.edu/rsvp?id=383369"
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Adams House residents",
-    "evidence": "Hosted by Adams House",
-    "basis": "inferred"
-   },
-   "summary": "Adams House Winter Formal: will include entertainment (string quartet, bands, DJs), drinks, food, many decorations, and many other bells and whistles. The theme is nutcracker. Takes place in the wider Adams Dining Hall. Food Provided (charcuterie spread, finger food / hors d’oeuvres, cakes, fruit cups. Christmas…",
-   "blurb": "Adams House Winter Formal: will include entertainment (string quartet, bands, DJs), drinks, food, many decorations, and many other bells and whistles. Takes place in the wider Adams Dining Hall. Food Provided (charcuterie spread, finger food / hors d’oeuvres…",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Lowell Lecture Hall",
-   "lat": 42.376679,
-   "lon": -71.115465,
-   "geo_method": "gazetteer",
-   "walk_min": 5
-  },
   {
    "id": "036f0e9c1509",
    "title": "Calling All Harvard Student Founders: Apply for the 2027 President’s Innovation Challenge today!",
@@ -2139,6 +851,49 @@
    "walk_min": 7
   },
   {
+   "id": "9daed0936652",
+   "title": "Events Calendar",
+   "url": "https://hls.harvard.edu/calendar/",
+   "source_id": "suggested",
+   "source_name": "Suggested calendar: HLS",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-07T12:00:00-05:00",
+   "end": null,
+   "date": "2026-12-07",
+   "all_day": true,
+   "location": "",
+   "online": false,
+   "host": "",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "required",
+    "evidence": "RSVP required by noon on Monday, November 30.",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "December 7 Monday • 2 events Study Paws 12:00 pm - 1:00 pm Take a pause from studying on Monday, Dec. 7, from 12-1 p.m., and stop by the library for some snacks and pawsitive vibes with Sasha, Harvard’s community engagement dog; Woofus and his human, Prof. Zittrain; and Lulu, an emotional support dog. Late Night…",
+   "blurb": "Take a pause from studying on Monday, Dec. 7, from 12-1 p.m., and stop by the library for some snacks and pawsitive vibes with Sasha, Harvard’s community engagement dog; Woofus and his human, Prof. Zittrain; and Lulu, an emotional support dog. The early bird…",
+   "event_page": true,
+   "notes": "",
+   "place_name": "Harvard Law School",
+   "lat": 42.379106,
+   "lon": -71.119679,
+   "geo_method": "host",
+   "walk_min": 10
+  },
+  {
    "id": "94a3a24d2f2b",
    "title": "Public Research Talk: How Divinity Scholars Found the Human in the Humanities",
    "url": "https://news.harvard.edu/gazette/harvard-events/events-calendar/?trumbaEmbed=view%3Devent%26eventid%3D211408597",
@@ -2546,9 +1301,14 @@
     {
      "source_name": "Newsletter: Asia Bulletin: December 4–18, 2026",
      "url": "https://asiacenter.harvard.edu/events/book-talk-presence-peach-spring-daoism-ritual-and-locality"
+    },
+    {
+     "source_name": "Newsletter: AC This Week: TODAY: Book Talk on The Presence of Peach Spring; Student Language",
+     "url": "https://asiacenter.harvard.edu/events/book-talk-presence-peach-spring-daoism-ritual-and-locality"
     }
    ],
    "aliases": [
+    "881250fcd09f",
     "881250fcd09f",
     "881250fcd09f"
    ],
@@ -3861,6 +2621,49 @@
    "walk_min": 2
   },
   {
+   "id": "15ab5dffcede",
+   "title": "Soft Power to Economic Sovereignty: Culture, Commerce, and Africa's Influence",
+   "url": "https://www.hks.harvard.edu/events/soft-power-economic-sovereignty-culture-commerce-and-africas-influence",
+   "source_id": "hks",
+   "source_name": "Harvard Kennedy School",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-08T12:30:00-05:00",
+   "end": "2026-12-08T14:00:00-05:00",
+   "date": "2026-12-08",
+   "all_day": false,
+   "location": "Littauer L-332 Deland",
+   "online": false,
+   "host": "Program on Diplomacy and Statecraft; Mossavar-Rahmani Center for Business and Government",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "required",
+    "evidence": "RSVP link on the event page",
+    "link": "https://hksexeced.tfaforms.net/f/registration?e=a4oPp000001n74bIAA"
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "From Soft Power to Economic Sovereignty: Culture, Commerce, and Africa's Global Influence This special session of the Cultural Diplomacy Initiative Study Group, co-sponsored by the Program on Diplomacy and Statecraft and the Mossavar-Rahmani Center for Business and Government, will explore the intersection of cultural…",
+   "blurb": "This special session of the Cultural Diplomacy Initiative Study Group, co-sponsored by the Program on Diplomacy and Statecraft and the Mossavar-Rahmani Center for Business and Government, will explore the intersection of cultural influence, business, economic…",
+   "event_page": true,
+   "notes": "",
+   "place_name": "Littauer Building, Harvard Kennedy School",
+   "lat": 42.371045,
+   "lon": -71.12209,
+   "geo_method": "gazetteer",
+   "walk_min": 18
+  },
+  {
    "id": "33aa6dcef821",
    "title": "2026 Microbial Sciences Symposium",
    "url": "https://events.college.harvard.edu/event/225127-2026-microbial-sciences-symposium",
@@ -4010,6 +2813,7 @@
    "source_name": "Newsletter: Upcoming Events at the Fairbank Center",
    "also_listed": [],
    "aliases": [
+    "9aadf98b8724",
     "9aadf98b8724"
    ],
    "suggested": null,
@@ -5586,9 +4390,9 @@
    "walk_min": 16
   },
   {
-   "id": "85c790d8f8ba",
+   "id": "d5b4c6e96880",
    "title": "Can Tech Outweigh a Collapse in Cooperation? Global Development in 2027",
-   "url": "https://www.hks.harvard.edu/events/can-tech-outweigh-collapse-cooperation-global-development-2027",
+   "url": "https://www.hks.harvard.edu/index%2Ephp/events/can-tech-outweigh-collapse-cooperation-global-development-2027",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -5599,18 +4403,18 @@
    "end": "2026-12-09T18:00:00-05:00",
    "date": "2026-12-09",
    "all_day": false,
-   "location": "L-324 Fainsod Room",
+   "location": "",
    "online": false,
-   "host": "Mossavar-Rahmani Center for Business and Government",
+   "host": "",
    "food": {
     "status": "none",
     "types": [],
     "evidence": ""
    },
    "registration": {
-    "status": "required",
-    "evidence": "RSVP link on the event page",
-    "link": "https://hksexeced.tfaforms.net/f/registration?e=a4oPp000001mfZlIAI"
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
    },
    "audience": {
     "level": "unknown",
@@ -5618,15 +4422,15 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "Since 2000 we have seen a golden age of progress on global health, financial inclusion and other measures of the life and livelihoods of the poorest around the world. That has, in part, been the result of technological progress combined with extraordinary international cooperation in funding and policy. Today, the…",
-   "blurb": "we have seen a golden age of progress on global health, financial inclusion and other measures of the life and livelihoods of the poorest around the world. That has, in part, been the result of technological progress combined with extraordinary international…",
+   "summary": "",
+   "blurb": "",
    "event_page": true,
    "notes": "",
-   "place_name": "Littauer Building, Harvard Kennedy School",
-   "lat": 42.371045,
-   "lon": -71.12209,
-   "geo_method": "gazetteer",
-   "walk_min": 18
+   "place_name": "Harvard Kennedy School",
+   "lat": 42.371989,
+   "lon": -71.121761,
+   "geo_method": "host",
+   "walk_min": 16
   },
   {
    "id": "921acff0bf62",
@@ -5652,7 +4456,7 @@
    },
    "registration": {
     "status": "required",
-    "evidence": "RSVP link on the event page",
+    "evidence": "If you don’t have a Harvard ID, please register by 10 a.m. on the day of the event to ensure your name is on the security list and you can access the building.",
     "link": "https://hksexeced.tfaforms.net/f/registration?e=a4oPp000001mtG9IAI"
    },
    "audience": {
@@ -9293,6 +8097,51 @@
    "walk_min": 7
   },
   {
+   "id": "acdf3f62bd4d",
+   "title": "Weekly SCR Dinner Table",
+   "url": "https://events.college.harvard.edu/winthrop-house/event/225225-weekly-scr-dinner-table",
+   "source_id": "college",
+   "source_name": "Harvard College events",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-13T17:00:00-05:00",
+   "end": "2026-12-13T19:30:00-05:00",
+   "date": "2026-12-13",
+   "all_day": false,
+   "location": "Winthrop DHall",
+   "online": false,
+   "host": "Winthrop House",
+   "food": {
+    "status": "likely",
+    "types": [
+     "Dinner"
+    ],
+    "evidence": "Weekly SCR Dinner Table"
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "restricted",
+    "group": "Winthrop House residents",
+    "evidence": "Hosted by Winthrop House",
+    "basis": "inferred"
+   },
+   "summary": "Winthrop’s Senior Common Room (SCR) refers to both a physical location and a group of people. The group of people that is Winthrop’s SCR comprises scholars and professionals from a diversity of backgrounds as well as the Resident Tutors, Scholars-in-Residence, and various other Winthrop staff. See…",
+   "blurb": "Winthrop’s Senior Common Room (SCR) refers to both a physical location and a group of people. The group of people that is Winthrop’s SCR comprises scholars and professionals from a diversity of backgrounds as well as the Resident Tutors…",
+   "event_page": true,
+   "notes": "",
+   "place_name": "Winthrop House",
+   "lat": 42.370356,
+   "lon": -71.118646,
+   "geo_method": "host",
+   "walk_min": 15
+  },
+  {
    "id": "9b3ba5905880",
    "title": "Midwinter Revels 2026: American Crossroads - A Solstice Celebration",
    "url": "https://news.harvard.edu/gazette/harvard-events/events-calendar/?trumbaEmbed=view%3Devent%26eventid%3D212041706",
@@ -9334,6 +8183,789 @@
    "lon": -71.115122,
    "geo_method": "gazetteer",
    "walk_min": 5
+  },
+  {
+   "id": "b8de6c28be91",
+   "title": "Final Examination Period. (12/10/2026 - 12/19/2026 Sundays not included)",
+   "url": "https://events.college.harvard.edu/academic_calendar/event/197593-final-examination-period-12102026-12192026",
+   "source_id": "college",
+   "source_name": "Harvard College events",
+   "also_listed": [],
+   "aliases": [
+    "f32ced670e02"
+   ],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T00:00:00-05:00",
+   "end": null,
+   "date": "2026-12-14",
+   "all_day": true,
+   "location": "",
+   "online": false,
+   "host": "Academic Calendar",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "required",
+    "evidence": "Registration link on the event page",
+    "link": "https://registrar.fas.harvard.edu/take-exams"
+   },
+   "audience": {
+    "level": "restricted",
+    "group": "Harvard College students",
+    "evidence": "Harvard College calendar, no sign it is open to others",
+    "basis": "default"
+   },
+   "summary": "No exams on Sunday. Please visit the Take Exams webpage on the FAS Registrar’s Office website.",
+   "blurb": "Please visit the Take Exams webpage on the FAS Registrar’s Office website.",
+   "event_page": true,
+   "notes": "",
+   "place_name": "",
+   "lat": null,
+   "lon": null,
+   "geo_method": null,
+   "walk_min": null
+  },
+  {
+   "id": "52b0ea8ce334",
+   "title": "Muriel Siebert: Redefining Power and Possibility on Wall Street",
+   "url": "https://www.library.hbs.edu/special-collections-and-archives/exhibits/muriel-siebert",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T07:00:00-05:00",
+   "end": "2026-12-14T19:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "North Lobby, Baker Library | Bloomberg Center, Harvard Business School, Soldiers Field Road, Boston",
+   "online": false,
+   "host": "Supported by the de Gaspé Beaubien Family Endowment at Harvard Business School and organized by Baker Library Special Collections and Archives",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "public",
+    "group": "",
+    "evidence": "Open to the public Monday-Thursday, 7:00 AM-7:00 PM, Friday, 7:00 AM-5:00 PM, excluding holidays.",
+    "basis": "text"
+   },
+   "summary": "Muriel Siebert: Redefining Power and Possibility on Wall Street traces the career of Muriel Siebert, the first woman to buy a seat on the New York Stock Exchange in 1967. Drawing on photographs, correspondence, advertisements, and contemporary media coverage from the Muriel Siebert Collection, generously donated to…",
+   "blurb": "Muriel Siebert: Redefining Power and Possibility on Wall Street traces the career of Muriel Siebert, the first woman to buy a seat on the New York Stock Exchange in 1967.",
+   "event_page": true,
+   "notes": "Harvard Key required: No",
+   "place_name": "Harvard Business School",
+   "lat": 42.365962,
+   "lon": -71.121506,
+   "geo_method": "gazetteer",
+   "walk_min": 24
+  },
+  {
+   "id": "07e1a7553bc3",
+   "title": "AI on Trial: Law, Liability, and Governance in the Age of AI",
+   "url": "https://www.hks.harvard.edu/events/ai-trial-law-liability-and-governance-age-ai",
+   "source_id": "hks",
+   "source_name": "Harvard Kennedy School",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T09:00:00-05:00",
+   "end": "2026-12-14T10:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Online",
+   "online": true,
+   "host": "Carr-Ryan Center for Human Rights",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "required",
+    "evidence": "RSVP link on the event page",
+    "link": "https://harvard.zoom.us/webinar/register/WN_Mje4HQLEQ9SoKIu_b6_bAA"
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "As artificial intelligence transforms how societies operate, legal systems around the world are confronting urgent questions of culpability, accountability, and fundamental rights. Join Carr-Ryan Center Director, Professor Mathias Risse for a conversation with Sujeet Kumar, member of Parliament in India’s Rajya Sabha,…",
+   "blurb": "As artificial intelligence transforms how societies operate, legal systems around the world are confronting urgent questions of culpability, accountability, and fundamental rights. Join Carr-Ryan Center Director, Professor Mathias Risse for a conversation…",
+   "event_page": true,
+   "notes": "",
+   "place_name": "",
+   "lat": null,
+   "lon": null,
+   "geo_method": null,
+   "walk_min": null
+  },
+  {
+   "id": "02b3296f5a94",
+   "title": "Au: Origins Unearthed",
+   "url": "https://www.hmnh.harvard.edu/au-origins-unearthed",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T09:00:00-05:00",
+   "end": "2026-12-14T17:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Harvard Museum of Natural History, 26 Oxford St., Cambridge",
+   "online": false,
+   "host": "Harvard Museums of Science & Culture",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Au: Origins Unearthed is a new Exhibit Spotlight in the Earth & Planetary Sciences Gallery that follows gold from the geological forces that formed it, through the scientific research that decodes its origins, to the studios of six visionary jewelers working today. At its scientific core, the spotlight draws on…",
+   "blurb": "Au: Origins Unearthed is a new Exhibit Spotlight in the Earth & Planetary Sciences Gallery that follows gold from the geological forces that formed it, through the scientific research that decodes its origins, to the studios of six visionary jewelers working…",
+   "event_page": true,
+   "notes": "Cost: $20 | Harvard Key required: No",
+   "place_name": "Harvard Museum of Natural History",
+   "lat": 42.378466,
+   "lon": -71.115646,
+   "geo_method": "gazetteer",
+   "walk_min": 5
+  },
+  {
+   "id": "70f743fe0ad6",
+   "title": "Collecting Wonders: Tomorrow’s Discoveries",
+   "url": "https://www.hmnh.harvard.edu/collecting-wonders",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T09:00:00-05:00",
+   "end": "2026-12-14T17:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Harvard Museum of Natural History, 26 Oxford St., Cambridge",
+   "online": false,
+   "host": "Harvard Museum of Natural History",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "When you imagine a museum, you might picture cases of artifacts. But the objects on display at the Harvard Museum of Natural History are a tiny percentage of the total collections. Behind the scenes, experts care for 26 million specimens. These objects form the basis for studying life on Earth. They are records of the…",
+   "blurb": "When you imagine a museum, you might picture cases of artifacts. But the objects on display at the Harvard Museum of Natural History are a tiny percentage of the total collections. Behind the scenes, experts care for 26 million specimens. These objects form…",
+   "event_page": true,
+   "notes": "Cost: Regular museum admission rates apply | Harvard Key required: No",
+   "place_name": "Harvard Museum of Natural History",
+   "lat": 42.378466,
+   "lon": -71.115646,
+   "geo_method": "gazetteer",
+   "walk_min": 5
+  },
+  {
+   "id": "31d639da87b4",
+   "title": "Cooking Up Change: Women’s Agency and Community Building Through Cookbooks",
+   "url": "https://www.radcliffe.harvard.edu/event/2026-cooking-up-change-exhibition",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T09:00:00-05:00",
+   "end": "2026-12-14T16:30:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Lia and William Poorvu Gallery, Schlesinger Library, 3 James St., Cambridge",
+   "online": false,
+   "host": "Harvard Radcliffe Institute",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Drawn from the Schlesinger Library’s collection of more than 4,300 community cookbooks, ‘Cooking Up Change: Women’s Agency and Community Building Through Cookbooks’ explores the cultural and historical significance of community cookbooks from the nineteenth century to today. These volumes document how women’s groups…",
+   "blurb": "Drawn from the Schlesinger Library’s collection of more than 4,300 community cookbooks, ‘Cooking Up Change: Women’s Agency and Community Building Through Cookbooks’ explores the cultural and historical significance of community cookbooks from the nineteenth…",
+   "event_page": true,
+   "notes": "Cost: Free",
+   "place_name": "Schlesinger Library, Radcliffe Yard",
+   "lat": 42.375748,
+   "lon": -71.123127,
+   "geo_method": "gazetteer",
+   "walk_min": 15
+  },
+  {
+   "id": "5b8cff144ebf",
+   "title": "From Iran: A Visual Testimony",
+   "url": "https://peabody.harvard.edu/iran-visual-testimony",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T09:00:00-05:00",
+   "end": "2026-12-14T17:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Peabody Museum of Archaeology & Ethnology, 11 Divinity Ave., Cambridge",
+   "online": false,
+   "host": "Harvard Museum of Science & Culture",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Created over the course of fourteen years, Azadeh Akhlaghi’s project stages and photographs pivotal moments from Iran’s tumultuous twentieth-century history. Drawing on meticulous archival research and her background in cinema, she casts professional and nonprofessional actors and photographs each scene from multiple…",
+   "blurb": "Created over the course of fourteen years, Azadeh Akhlaghi’s project stages and photographs pivotal moments from Iran’s tumultuous twentieth-century history. Drawing on meticulous archival research and her background in cinema, she casts professional and…",
+   "event_page": true,
+   "notes": "Cost: Regular admission applies | Harvard Key required: No",
+   "place_name": "Peabody Museum",
+   "lat": 42.378214,
+   "lon": -71.114928,
+   "geo_method": "gazetteer",
+   "walk_min": 4
+  },
+  {
+   "id": "bdddd1c4c169",
+   "title": "Pop Quiz: 1776",
+   "url": "https://hmsc.harvard.edu/visit/",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T09:00:00-05:00",
+   "end": "2026-12-14T17:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Harvard Museum of Natural History, 26 Oxford St., Cambridge",
+   "online": false,
+   "host": "Harvard Museum of Natural History",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Step back into the 18th century and put your detective skills to the test! Pop Quiz: 1776 takes you on a four-museum adventure to uncover surprising ways that life at Harvard was both similar to and — or different from — today. Would Harvard students in 1776 have known about the things we see and do today? Take a…",
+   "blurb": "Step back into the 18th century and put your detective skills to the test! Pop Quiz: 1776 takes you on a four-museum adventure to uncover surprising ways that life at Harvard was both similar to and — or different from — today. Would Harvard students in 1776…",
+   "event_page": true,
+   "notes": "Cost: Regular museum admission rates apply | Harvard Key required: No",
+   "place_name": "Harvard Museum of Natural History",
+   "lat": 42.378466,
+   "lon": -71.115646,
+   "geo_method": "gazetteer",
+   "walk_min": 5
+  },
+  {
+   "id": "0d3afbf0ca74",
+   "title": "Rubies",
+   "url": "https://www.hmnh.harvard.edu/rubies",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T09:00:00-05:00",
+   "end": "2026-12-14T17:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Harvard Museum of Natural History, 26 Oxford St., Cambridge",
+   "online": false,
+   "host": "Harvard Museums of Science & Culture Harvard Museum of Natural History",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Rubies is a new, intimate collection of stunning minerals, gemstones, and jewelry on display in the Earth & Planetary Sciences Gallery. Ruby, the red variety of the mineral corundum, owes its vibrant color to trace amounts of chromium in its crystal structure. This element also gives many rubies a striking…",
+   "blurb": "Rubies is a new, intimate collection of stunning minerals, gemstones, and jewelry on display in the Earth & Planetary Sciences Gallery. Ruby, the red variety of the mineral corundum, owes its vibrant color to trace amounts of chromium in its crystal structure.",
+   "event_page": true,
+   "notes": "Cost: Regular museum admission rates apply | Harvard Key required: No",
+   "place_name": "Harvard Museum of Natural History",
+   "lat": 42.378466,
+   "lon": -71.115646,
+   "geo_method": "gazetteer",
+   "walk_min": 5
+  },
+  {
+   "id": "782397041d1a",
+   "title": "50 Shades of Modern",
+   "url": "https://library.harvard.edu/exhibits/50-shades-modern",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T10:00:00-05:00",
+   "end": "2026-12-14T17:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Houghton Library, Harvard Yard, Cambridge",
+   "online": false,
+   "host": "Houghton Library",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Seeking to provoke both “wow, what an amazing object” and “wow, I didn’t know Houghton collected stuff like that,” \"50 Shades of Modern\" showcases just a few of the thousands of acquisitions Houghton’s Modern Books and Manuscripts Department has made over the past 20 years. Dating from 1800 to the present, these items…",
+   "blurb": "Seeking to provoke both “wow, what an amazing object” and “wow, I didn’t know Houghton collected stuff like that,” \"50 Shades of Modern\" showcases just a few of the thousands of acquisitions Houghton’s Modern Books and Manuscripts Department has made over the…",
+   "event_page": true,
+   "notes": "Harvard Key required: No",
+   "place_name": "Houghton Library",
+   "lat": 42.373191,
+   "lon": -71.115923,
+   "geo_method": "gazetteer",
+   "walk_min": 9
+  },
+  {
+   "id": "7dc464d3b9d9",
+   "title": "Adam Smith and the other revolution of 1776",
+   "url": "https://library.harvard.edu/exhibits/adam-smith-and-other-revolution-1776",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T10:00:00-05:00",
+   "end": "2026-12-14T17:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Houghton Library, Harvard Yard, Cambridge",
+   "online": false,
+   "host": "Houghton Library",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "This exhibition features two items by the Scottish moral philosopher Adam Smith: his monumental two-volume \"Inquiry into the Nature and Causes of the Wealth of Nations\" (1776) and a signed letter to his publisher, William Strahan, from that same year. Smith famously argued that economic prosperity is driven by open…",
+   "blurb": "This exhibition features two items by the Scottish moral philosopher Adam Smith: his monumental two-volume \"Inquiry into the Nature and Causes of the Wealth of Nations\" (1776) and a signed letter to his publisher, William Strahan, from that same year. Smith…",
+   "event_page": true,
+   "notes": "Harvard Key required: No",
+   "place_name": "Houghton Library",
+   "lat": 42.373191,
+   "lon": -71.115923,
+   "geo_method": "gazetteer",
+   "walk_min": 9
+  },
+  {
+   "id": "efa476e159ab",
+   "title": "Ceramics Program Winter Show and Sale",
+   "url": "https://ofa.fas.harvard.edu/ceramics/show-and-sale",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T10:00:00-05:00",
+   "end": "2026-12-14T19:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Ceramics Program, Office for the Arts at Harvard, 224 Western Ave, Allston",
+   "online": false,
+   "host": "Ceramics Program, Office for the Arts at Harvard",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Come shop this annual four-day exhibition and sale featuring thousands of pieces of original ceramic artwork by instructors, staff, and participants in classes at the Ceramics Program, Office for the Arts at Harvard. You'll find a dazzling array of pottery, sculpture, items for the home and garden, ceramic jewelry,…",
+   "blurb": "Come shop this annual four-day exhibition and sale featuring thousands of pieces of original ceramic artwork by instructors, staff, and participants in classes at the Ceramics Program, Office for the Arts at Harvard. You'll find a dazzling array of pottery…",
+   "event_page": true,
+   "notes": "Cost: Free admission | Harvard Key required: No",
+   "place_name": "Harvard Ed Portal (Allston)",
+   "lat": 42.363142,
+   "lon": -71.131658,
+   "geo_method": "gazetteer",
+   "walk_min": 37
+  },
+  {
+   "id": "66715ee38cca",
+   "title": "Harvard and the American Revolution",
+   "url": "https://library.harvard.edu/exhibits/harvard-and-american-revolution",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T10:00:00-05:00",
+   "end": "2026-12-14T18:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Lammot du Pont Copeland Gallery, Pusey Library, Harvard University Archives, Harvard Yard, Cambridge",
+   "online": false,
+   "host": "Harvard University Archives",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "The American Revolution (1775-1783) was a war between Great Britain and its 13 American colonies. Colonists who supported independence believed they should have more control over their own laws and taxation, while the British wanted to keep the colonies under Imperial rule. These disagreements grew into open conflict…",
+   "blurb": "The American Revolution (1775-1783) was a war between Great Britain and its 13 American colonies. Colonists who supported independence believed they should have more control over their own laws and taxation, while the British wanted to keep the colonies under…",
+   "event_page": true,
+   "notes": "Cost: Free and open to the public | Harvard Key required: No",
+   "place_name": "Harvard Yard",
+   "lat": 42.37409,
+   "lon": -71.116716,
+   "geo_method": "gazetteer",
+   "walk_min": 9
+  },
+  {
+   "id": "f6e0acbe61dd",
+   "title": "Making a Scene: 125 Years of the Harvard Theatre Collection",
+   "url": "https://library.harvard.edu/exhibits/making-scene-0",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T10:00:00-05:00",
+   "end": "2026-12-14T17:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Houghton Library, Harvard Yard, Cambridge",
+   "online": false,
+   "host": "Houghton Library",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Founded in 1901, the Harvard Theatre Collection is one of the world’s largest repositories for rare books, manuscripts, illustrations, and archives relating to the performing arts. Pairing archival objects with a defining moment from the past 125 years, this exhibition celebrates the extraordinary breadth of HTC’s…",
+   "blurb": "Founded in 1901, the Harvard Theatre Collection is one of the world’s largest repositories for rare books, manuscripts, illustrations, and archives relating to the performing arts. Pairing archival objects with a defining moment from the past 125 years, this…",
+   "event_page": true,
+   "notes": "Harvard Key required: No",
+   "place_name": "Houghton Library",
+   "lat": 42.373191,
+   "lon": -71.115923,
+   "geo_method": "gazetteer",
+   "walk_min": 9
+  },
+  {
+   "id": "850110bd4ae2",
+   "title": "Measurement on the Color Line: Scientific Instruments and the Making of Human Categories",
+   "url": "https://chsi.harvard.edu/measurement-color-line-scientific-instruments-and-making-human-categories",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T11:00:00-05:00",
+   "end": "2026-12-14T16:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Collection of Historical Scientific Instruments, Special Exhibitions Gallery, 1 Oxford St., Cambridge",
+   "online": false,
+   "host": "Harvard Museums of Science & Culture",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Everyone thinks they know what race is—but do they?\" Measurement on the Color Line traces how present-day ideas of race were shaped by scientific, biological, anthropological, and medical practices from the eighteenth century to today. The exhibition examines how scientific instruments, measurement, and data have been…",
+   "blurb": "Everyone thinks they know what race is—but do they?\" Measurement on the Color Line traces how present-day ideas of race were shaped by scientific, biological, anthropological, and medical practices from the eighteenth century to today. The exhibition examines…",
+   "event_page": true,
+   "notes": "Cost: Free | Harvard Key required: No",
+   "place_name": "Science Center",
+   "lat": 42.376491,
+   "lon": -71.117051,
+   "geo_method": "gazetteer",
+   "walk_min": 7
+  },
+  {
+   "id": "0150845b0819",
+   "title": "Dance in Public",
+   "url": "https://events.college.harvard.edu/ofa/event/223329-dance-in-public",
+   "source_id": "college",
+   "source_name": "Harvard College events",
+   "also_listed": [
+    {
+     "source_name": "Harvard Gazette calendar",
+     "url": "https://news.harvard.edu/gazette/harvard-events/events-calendar/?trumbaEmbed=view%3Devent%26eventid%3D212259029"
+    }
+   ],
+   "aliases": [
+    "7333c6931f0b"
+   ],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T12:00:00-05:00",
+   "end": "2026-12-14T13:30:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Richard A. and Susan F. Smith Campus Center",
+   "online": false,
+   "host": "Office for the Arts Dance Program",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "none",
+    "evidence": "Each individual lab session is open to Harvard student drop-in participation.",
+    "link": ""
+   },
+   "audience": {
+    "level": "likely",
+    "group": "Harvard student drop-in participation",
+    "evidence": "Each individual lab session is open to Harvard student drop-in participation.",
+    "basis": "text"
+   },
+   "summary": "Join the Dance in Public Undergraduate Research Fellows who will be investigating and activating sites throughout the academic year, exploring themes in design and architecture, civic engagement, creative research, and public life. Each individual lab session is open to Harvard student drop-in participation. REGISTER…",
+   "blurb": "who will be investigating and activating sites throughout the academic year, exploring themes in design and architecture, civic engagement, creative research, and public life. Each individual lab session is open to Harvard student drop-in participation. Visit…",
+   "event_page": true,
+   "notes": "",
+   "place_name": "Richard A. and Susan F. Smith Campus Center",
+   "lat": 42.372951,
+   "lon": -71.118484,
+   "geo_method": "source",
+   "walk_min": 12
+  },
+  {
+   "id": "91ef86da8d3b",
+   "title": "Global Football after the Manchester City Scandal",
+   "url": "https://ash.harvard.edu/events/global-football-after-the-manchester-city-scandal/",
+   "source_id": "ash",
+   "source_name": "Ash Center (HKS)",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T12:00:00-05:00",
+   "end": "2026-12-14T14:00:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Zoom Webinar",
+   "online": true,
+   "host": "Ash Center for Democratic Governance",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "required",
+    "evidence": "Registration link on the event page",
+    "link": "https://harvard.zoom.us/webinar/register/WN_Xd6UTKx9QqS6F8bOmtr_Vg#/registration"
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Join The Weatherhead Center for International Affairs and the Ash Center for Democratic Governance and Innovation for a webinar on how financialization since the 1990s has changed the economics, the culture and expectations of football fans, players, clubs and organizers. What does the Manchester City scandal tell us…",
+   "blurb": "Join The Weatherhead Center for International Affairs and the Ash Center for Democratic Governance and Innovation for a webinar on how financialization since the 1990s has changed the economics, the culture and expectations of football fans, players, clubs…",
+   "event_page": true,
+   "notes": "",
+   "place_name": "",
+   "lat": null,
+   "lon": null,
+   "geo_method": null,
+   "walk_min": null
+  },
+  {
+   "id": "06ca51843388",
+   "title": "Ashes and Diamonds",
+   "url": "https://harvardfilmarchive.org/calendar/ashes-and-diamonds-2026-12",
+   "source_id": "gazette",
+   "source_name": "Harvard Gazette calendar",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-14T19:00:00-05:00",
+   "end": "2026-12-14T20:40:00-05:00",
+   "date": "2026-12-14",
+   "all_day": false,
+   "location": "Harvard Film Archive, 24 Quincy St., Cambridge",
+   "online": false,
+   "host": "Harvard Film Archive",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "required",
+    "evidence": "Registration link on the event page",
+    "link": "https://harvardfilmarchive.org/calendar/ashes-and-diamonds-2026-12"
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Ashes and Diamonds adapts Jerzy Andrzejewski’s eponymous 1948 novel into one of Polish cinema’s strongest and most celebrated works. In his performance as militant Maciek, Zbigniew Cybulski approaches and at times surpasses the youthful, tragic cool of James Dean, while Jerzy Wójcik’s stark camerawork ignites an…",
+   "blurb": "Ashes and Diamonds adapts Jerzy Andrzejewski’s eponymous 1948 novel into one of Polish cinema’s strongest and most celebrated works. In his performance as militant Maciek, Zbigniew Cybulski approaches and at times surpasses the youthful, tragic cool of James…",
+   "event_page": true,
+   "notes": "Cost: $10 / $8 seniors & non-Harvard students / Harvard students free | Harvard Key required: No",
+   "place_name": "Carpenter Center",
+   "lat": 42.373704,
+   "lon": -71.114276,
+   "geo_method": "gazetteer",
+   "walk_min": 7
   }
  ],
  "suggestions": [
@@ -9466,6 +9098,30 @@
    "sent": "2026-12-06",
    "items": 0,
    "sender": "David Rockefeller Center for Latin American Studies"
+  },
+  {
+   "subject": null,
+   "sent": "2026-12-07",
+   "items": 0,
+   "sender": null
+  },
+  {
+   "subject": "Upcoming Events at the Fairbank Center",
+   "sent": "2026-12-07",
+   "items": 1,
+   "sender": "Fairbank Center for Chinese Studies"
+  },
+  {
+   "subject": "AC This Week: TODAY: Book Talk on The Presence of Peach Spring; Student Language and Research Summer",
+   "sent": "2026-12-07",
+   "items": 1,
+   "sender": "Harvard University Asia Center"
+  },
+  {
+   "subject": "The Hutch: December 7 - December 13, 2026",
+   "sent": "2026-12-07",
+   "items": 0,
+   "sender": "Hutchins Center for African & African American Research, Har"
   }
  ]
 }
