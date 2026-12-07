@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T13:45:31-05:00",
+ "generated_at": "2026-12-06T20:14:45-05:00",
  "window": {
   "start": "2026-12-06",
   "end": "2026-12-13"
@@ -22,7 +22,7 @@
    "error": null,
    "n_events": 129,
    "n_food": 2,
-   "seconds": 0.5
+   "seconds": 0.6
   },
   {
    "id": "hks",
@@ -32,7 +32,7 @@
    "error": null,
    "n_events": 11,
    "n_food": 0,
-   "seconds": 0.5
+   "seconds": 1.5
   },
   {
    "id": "hls",
@@ -42,7 +42,7 @@
    "error": null,
    "n_events": 6,
    "n_food": 2,
-   "seconds": 5.9
+   "seconds": 6.9
   },
   {
    "id": "college",
@@ -52,7 +52,7 @@
    "error": null,
    "n_events": 83,
    "n_food": 11,
-   "seconds": 2.1
+   "seconds": 0.3
   },
   {
    "id": "ash",
@@ -62,7 +62,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 2.2
+   "seconds": 2.1
   },
   {
    "id": "shorenstein",
@@ -72,7 +72,7 @@
    "error": null,
    "n_events": 2,
    "n_food": 0,
-   "seconds": 10.4
+   "seconds": 8.8
   },
   {
    "id": "fairbank",
@@ -82,7 +82,7 @@
    "error": null,
    "n_events": 4,
    "n_food": 0,
-   "seconds": 6.6
+   "seconds": 0.1
   },
   {
    "id": "newsletter",
@@ -92,7 +92,7 @@
    "error": null,
    "n_events": 5,
    "n_food": 2,
-   "seconds": 21.8
+   "seconds": 10.6
   },
   {
    "id": "suggested",
@@ -102,7 +102,7 @@
    "error": null,
    "n_events": 1,
    "n_food": 0,
-   "seconds": 1.6
+   "seconds": 2.8
   }
  ],
  "stats": {
@@ -112,7 +112,7 @@
   "forwarded": 1,
   "forwarded_listed": 1,
   "food_restricted": 13,
-  "seconds": 26.6
+  "seconds": 15.3
  },
  "events": [
   {
@@ -726,7 +726,7 @@
   },
   {
    "id": "963778fca9d2",
-   "title": "Harvard University Women’s Squash vs Virginia",
+   "title": "[L] Harvard University Women’s Squash vs Virginia",
    "url": "https://events.college.harvard.edu/event/224548-harvard-university-womens-squash-vs-virginia",
    "source_id": "college",
    "source_name": "Harvard College events",
@@ -759,7 +759,7 @@
     "evidence": "Harvard College calendar, no sign it is open to others",
     "basis": "default"
    },
-   "summary": "Harvard University Women’s Squash vs Virginia Streaming Video: https://www.youtube.com/@HarvardCrimson/streams URL:https://gocrimson.com/calendar.aspx?game_id=33551&sport_id=36",
+   "summary": "[L] Harvard University Women’s Squash vs Virginia L 2-7 Streaming Video: https://www.youtube.com/@HarvardCrimson/streams URL:https://gocrimson.com/calendar.aspx?game_id=33551&sport_id=36",
    "blurb": "",
    "event_page": true,
    "notes": "",
@@ -3765,9 +3765,9 @@
    "walk_min": 13
   },
   {
-   "id": "6274432731b5",
+   "id": "69871b4844ee",
    "title": "Debt collection lawsuits: What you need to know to report on them",
-   "url": "https://www.hks.harvard.edu/index%2ephp/events/debt-collection-lawsuits-what-you-need-know-report-them",
+   "url": "https://www.hks.harvard.edu/events/debt-collection-lawsuits-what-you-need-know-report-them",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [
@@ -3785,9 +3785,9 @@
    "end": "2026-12-08T13:00:00-05:00",
    "date": "2026-12-08",
    "all_day": false,
-   "location": "",
-   "online": false,
-   "host": "",
+   "location": "Online",
+   "online": true,
+   "host": "Shorenstein Center on Media, Politics and Public Policy",
    "food": {
     "status": "none",
     "types": [],
@@ -3795,7 +3795,7 @@
    },
    "registration": {
     "status": "required",
-    "evidence": "Registration link on the event page",
+    "evidence": "RSVP link on the event page",
     "link": "https://harvard.zoom.us/webinar/register/WN_Zcn_y3FDQfqoGFbISeJ37Q#/registration"
    },
    "audience": {
@@ -3804,15 +3804,15 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "",
-   "blurb": "As debt collection lawsuits continue to rise in the U.S., this webinar, co-hosted with The Pew Charitable Trusts, will explore how medical and credit card debt end up in state and local courts, disparities in court outcomes, and policies states are pursuing…",
+   "summary": "Debt collection lawsuits have steadily risen in the U.S. since the COVID-19 pandemic. Research shows Black and Hispanic borrowers are more likely than white borrowers to have a court judgment against them in debt collection cases. Borrowers past due on their debts may face a variety of collection actions from lenders,…",
+   "blurb": "Debt collection lawsuits have steadily risen in the U.S. since the COVID-19 pandemic. Research shows Black and Hispanic borrowers are more likely than white borrowers to have a court judgment against them in debt collection cases. Borrowers past due on their…",
    "event_page": true,
    "notes": "",
-   "place_name": "Harvard Kennedy School",
-   "lat": 42.371989,
-   "lon": -71.121761,
-   "geo_method": "host",
-   "walk_min": 16
+   "place_name": "",
+   "lat": null,
+   "lon": null,
+   "geo_method": null,
+   "walk_min": null
   },
   {
    "id": "9fcc060ec02f",
@@ -4138,9 +4138,9 @@
    "walk_min": 12
   },
   {
-   "id": "a7e53457433a",
+   "id": "41a018e87085",
    "title": "Driverless Money? Who Decides, Answers, and Who Oversees When AI Agents Invest",
-   "url": "https://www.hks.harvard.edu/index%2Ephp/events/driverless-money-who-decides-answers-and-who-oversees-when-ai-agents-invest",
+   "url": "https://www.hks.harvard.edu/events/driverless-money-who-decides-answers-and-who-oversees-when-ai-agents-invest",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -4151,18 +4151,18 @@
    "end": "2026-12-08T17:30:00-05:00",
    "date": "2026-12-08",
    "all_day": false,
-   "location": "",
+   "location": "Littauer Building - L-163",
    "online": false,
-   "host": "",
+   "host": "Mossavar-Rahmani Center for Business and Government",
    "food": {
     "status": "none",
     "types": [],
     "evidence": ""
    },
    "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
+    "status": "required",
+    "evidence": "RSVP link on the event page",
+    "link": "https://hksexeced.tfaforms.net/f/registration?e=a4oPp000001maa5IAA"
    },
    "audience": {
     "level": "unknown",
@@ -4170,15 +4170,15 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "",
-   "blurb": "",
+   "summary": "Investment firms are starting to hand research, and soon decisions, to AI agents. When a machine proposes and a person signs, who is really deciding? Who answers when it goes wrong? And what should supervisors and investors be able to see? Led by M-RCBG Senior Fellow Jose Abad, this session features Quim Allard and…",
+   "blurb": "Investment firms are starting to hand research, and soon decisions, to AI agents. When a machine proposes and a person signs, who is really deciding? Who answers when it goes wrong? And what should supervisors and investors be able to see? Led by M-RCBG…",
    "event_page": true,
    "notes": "",
-   "place_name": "Harvard Kennedy School",
-   "lat": 42.371989,
-   "lon": -71.121761,
-   "geo_method": "host",
-   "walk_min": 16
+   "place_name": "Littauer Building, Harvard Kennedy School",
+   "lat": 42.371045,
+   "lon": -71.12209,
+   "geo_method": "gazetteer",
+   "walk_min": 18
   },
   {
    "id": "a6c236f80b1c",
@@ -5543,9 +5543,9 @@
    "walk_min": null
   },
   {
-   "id": "d7b63dd67ff3",
+   "id": "87d441dfb133",
    "title": "The Art of the Favor: Politics & M&A",
-   "url": "https://www.hks.harvard.edu/index%2Ephp/events/art-favor-politics-ma",
+   "url": "https://www.hks.harvard.edu/events/art-favor-politics-ma",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -5556,18 +5556,18 @@
    "end": "2026-12-09T17:15:00-05:00",
    "date": "2026-12-09",
    "all_day": false,
-   "location": "",
+   "location": "Ofer 401",
    "online": false,
-   "host": "",
+   "host": "Mossavar-Rahmani Center for Business and Government",
    "food": {
     "status": "none",
     "types": [],
     "evidence": ""
    },
    "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
+    "status": "required",
+    "evidence": "RSVP link on the event page",
+    "link": "https://hksexeced.tfaforms.net/f/registration?e=a4oPp000001maobIAA"
    },
    "audience": {
     "level": "unknown",
@@ -5575,8 +5575,8 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "",
-   "blurb": "",
+   "summary": "Led by M-RCBG Senior Fellow Maria Luisa Canovas, this study group examines why U.S. megadeals surged in 2025 while overall M&A activity fell to a 20-year low. Drawing on her more than 25 years of cross-border M&A experience, Maria Luisa will explore this “K-shaped” market, historical parallels, the administration’s…",
+   "blurb": "this study group examines why U.S. megadeals surged in 2025 while overall M&A activity fell to a 20-year low. Drawing on her more than 25 years of cross-border M&A experience, Maria Luisa will explore this “K-shaped” market, historical parallels, the…",
    "event_page": true,
    "notes": "",
    "place_name": "Harvard Kennedy School",
@@ -6637,9 +6637,9 @@
    "walk_min": null
   },
   {
-   "id": "339823667117",
+   "id": "ac4b141c943d",
    "title": "Space Industrial Diplomacy: a Framework to Mitigate Geopolitical Risk",
-   "url": "https://www.hks.harvard.edu/index%2Ephp/events/space-industrial-diplomacy-framework-mitigate-geopolitical-risk",
+   "url": "https://www.hks.harvard.edu/events/space-industrial-diplomacy-framework-mitigate-geopolitical-risk",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -6650,18 +6650,18 @@
    "end": "2026-12-10T13:15:00-05:00",
    "date": "2026-12-10",
    "all_day": false,
-   "location": "",
+   "location": "T-520 Allison Dining Room",
    "online": false,
-   "host": "",
+   "host": "Program on Emerging Technology, Scientific Advancement & Global Policy",
    "food": {
     "status": "none",
     "types": [],
     "evidence": ""
    },
    "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
+    "status": "required",
+    "evidence": "RSVP link on the event page",
+    "link": "https://hksexeced.tfaforms.net/f/registration?e=a4oPp000001l461IAA"
    },
    "audience": {
     "level": "unknown",
@@ -6669,20 +6669,20 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "",
-   "blurb": "",
+   "summary": "Post-World War II alliance structures are under strain as the world is undergoing a reorder. At the center of this strain are advanced, dual-use technologies including space, AI, quantum, and advanced compute, which now hold outsized national and economic security power, enabling individual firms to influence…",
+   "blurb": "Post-World War II alliance structures are under strain as the world is undergoing a reorder. At the center of this strain are advanced, dual-use technologies including space, AI, quantum, and advanced compute, which now hold outsized national and economic…",
    "event_page": true,
    "notes": "",
-   "place_name": "Harvard Kennedy School",
-   "lat": 42.371989,
-   "lon": -71.121761,
-   "geo_method": "host",
-   "walk_min": 16
+   "place_name": "Taubman Building, Harvard Kennedy School",
+   "lat": 42.371822,
+   "lon": -71.122151,
+   "geo_method": "gazetteer",
+   "walk_min": 17
   },
   {
-   "id": "feb48fb3285d",
+   "id": "d278ff628fe6",
    "title": "Remnants of the Oslo Process: Biometric Surveillance in the West Bank, 1999-2019",
-   "url": "https://www.hks.harvard.edu/index%2Ephp/events/remnants-oslo-process-biometric-surveillance-west-bank-1999-2019",
+   "url": "https://www.hks.harvard.edu/events/remnants-oslo-process-biometric-surveillance-west-bank-1999-2019",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -6693,9 +6693,9 @@
    "end": "2026-12-10T13:45:00-05:00",
    "date": "2026-12-10",
    "all_day": false,
-   "location": "",
+   "location": "One Brattle 350",
    "online": false,
-   "host": "",
+   "host": "International Security Program",
    "food": {
     "status": "none",
     "types": [],
@@ -6712,8 +6712,8 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "",
-   "blurb": "",
+   "summary": "While the Oslo process unfolded throughout the 1990s, tens of thousands of Palestinians traveled daily from the Occupied Territories to work in Israel. In the negotiations, Israeli officials agreed to maintain their employment after the Process’ completion, and planned to facilitate their passage into Israel with a…",
+   "blurb": "While the Oslo process unfolded throughout the 1990s, tens of thousands of Palestinians traveled daily from the Occupied Territories to work in Israel. In the negotiations, Israeli officials agreed to maintain their employment after the Process’ completion…",
    "event_page": true,
    "notes": "",
    "place_name": "Harvard Kennedy School",
@@ -6809,9 +6809,9 @@
    "walk_min": null
   },
   {
-   "id": "485f33b4582d",
+   "id": "4986620234a2",
    "title": "Pitching for Social Entrepreneurs: Performance Fundamentals",
-   "url": "https://www.hks.harvard.edu/index%2Ephp/events/pitching-social-entrepreneurs-performance-fundamentals",
+   "url": "https://www.hks.harvard.edu/events/pitching-social-entrepreneurs-performance-fundamentals",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -6822,18 +6822,18 @@
    "end": "2026-12-10T15:00:00-05:00",
    "date": "2026-12-10",
    "all_day": false,
-   "location": "",
+   "location": "W-g02 Seminar Room",
    "online": false,
-   "host": "",
+   "host": "Social Innovation + Change Initiative (SICI)",
    "food": {
     "status": "none",
     "types": [],
     "evidence": ""
    },
    "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
+    "status": "required",
+    "evidence": "RSVP link on the event page",
+    "link": "https://forms.gle/UZcocp7naB36LsmVA"
    },
    "audience": {
     "level": "unknown",
@@ -6841,8 +6841,8 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "",
-   "blurb": "",
+   "summary": "Join the Social Innovation + Change Initiative’s (SICI) Assistant Director of Programs, Devin Samuels for a workshop on pitch preparation and performance. From international biotech start-ups to Harvard founders to accelerators across Rhode Island, Detroit, and Boston, Devin has coached hundreds of people to…",
+   "blurb": "Join the Social Innovation + Change Initiative’s (SICI) Assistant Director of Programs, Devin Samuels for a workshop on pitch preparation and performance. From international biotech start-ups to Harvard founders to accelerators across Rhode Island, Detroit…",
    "event_page": true,
    "notes": "",
    "place_name": "Harvard Kennedy School",
@@ -9460,6 +9460,12 @@
    "sent": "2026-12-05",
    "items": 0,
    "sender": "Weatherhead Center for International Affairs"
+  },
+  {
+   "subject": "DRCLAS Weekly: Water, Health and the Law",
+   "sent": "2026-12-06",
+   "items": 0,
+   "sender": "David Rockefeller Center for Latin American Studies"
   }
  ]
 }
