@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T01:48:18-05:00",
+ "generated_at": "2026-12-09T19:56:32-05:00",
  "window": {
   "start": "2026-12-09",
   "end": "2026-12-16"
@@ -22,7 +22,7 @@
    "error": null,
    "n_events": 132,
    "n_food": 2,
-   "seconds": 0.3
+   "seconds": 0.6
   },
   {
    "id": "hks",
@@ -32,7 +32,7 @@
    "error": null,
    "n_events": 11,
    "n_food": 0,
-   "seconds": 6.4
+   "seconds": 0.4
   },
   {
    "id": "hls",
@@ -42,7 +42,7 @@
    "error": null,
    "n_events": 2,
    "n_food": 0,
-   "seconds": 5.8
+   "seconds": 5.3
   },
   {
    "id": "college",
@@ -50,9 +50,9 @@
    "homepage": "https://events.college.harvard.edu/",
    "ok": true,
    "error": null,
-   "n_events": 45,
+   "n_events": 46,
    "n_food": 5,
-   "seconds": 0.7
+   "seconds": 0.3
   },
   {
    "id": "ash",
@@ -72,7 +72,7 @@
    "error": null,
    "n_events": 1,
    "n_food": 0,
-   "seconds": 11.5
+   "seconds": 9.5
   },
   {
    "id": "fairbank",
@@ -82,7 +82,7 @@
    "error": null,
    "n_events": 1,
    "n_food": 0,
-   "seconds": 7.1
+   "seconds": 0.2
   },
   {
    "id": "newsletter",
@@ -92,7 +92,7 @@
    "error": null,
    "n_events": 1,
    "n_food": 0,
-   "seconds": 20.4
+   "seconds": 16.8
   },
   {
    "id": "suggested",
@@ -102,17 +102,17 @@
    "error": null,
    "n_events": 1,
    "n_food": 0,
-   "seconds": 1.9
+   "seconds": 2.0
   }
  ],
  "stats": {
-  "events": 177,
+  "events": 178,
   "food_confirmed": 6,
   "food_likely": 1,
   "forwarded": 1,
   "forwarded_listed": 1,
   "food_restricted": 6,
-  "seconds": 28.4
+  "seconds": 19.8
  },
  "events": [
   {
@@ -1000,49 +1000,6 @@
    "walk_min": 12
   },
   {
-   "id": "b0ac6e37ad4e",
-   "title": "Events Calendar",
-   "url": "https://hls.harvard.edu/calendar/",
-   "source_id": "suggested",
-   "source_name": "Suggested calendar: HLS",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2026-12-09T12:00:00-05:00",
-   "end": null,
-   "date": "2026-12-09",
-   "all_day": true,
-   "location": "",
-   "online": false,
-   "host": "",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "unknown",
-    "group": "",
-    "evidence": "",
-    "basis": "none"
-   },
-   "summary": "Showing 0 events for the week starting 12/09/2026 Compact View There are no events today.",
-   "blurb": "",
-   "event_page": true,
-   "notes": "",
-   "place_name": "Harvard Law School",
-   "lat": 42.379106,
-   "lon": -71.119679,
-   "geo_method": "host",
-   "walk_min": 10
-  },
-  {
    "id": "13e99ee75071",
    "title": "Ground Rules: Property and the Making and Remaking of the American Countryside",
    "url": "https://www.radcliffe.harvard.edu/event/2026-jessica-a-shoemaker-fellow-presentation-virtual",
@@ -1344,9 +1301,9 @@
    "walk_min": 16
   },
   {
-   "id": "52c22266e145",
+   "id": "d5b4c6e96880",
    "title": "Can Tech Outweigh a Collapse in Cooperation? Global Development in 2027",
-   "url": "https://www.hks.harvard.edu/index%2ephp/events/can-tech-outweigh-collapse-cooperation-global-development-2027",
+   "url": "https://www.hks.harvard.edu/index%2Ephp/events/can-tech-outweigh-collapse-cooperation-global-development-2027",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -1387,9 +1344,9 @@
    "walk_min": 16
   },
   {
-   "id": "05c7e8caa044",
+   "id": "921acff0bf62",
    "title": "Governing for Shared Prosperity",
-   "url": "https://www.hks.harvard.edu/index%2ephp/events/governing-shared-prosperity",
+   "url": "https://www.hks.harvard.edu/events/governing-shared-prosperity",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -1400,18 +1357,18 @@
    "end": "2026-12-09T18:15:00-05:00",
    "date": "2026-12-09",
    "all_day": false,
-   "location": "",
+   "location": "The Malkin Penthouse At Harvard Kennedy School",
    "online": false,
-   "host": "",
+   "host": "Reimagining the Economy",
    "food": {
     "status": "none",
     "types": [],
     "evidence": ""
    },
    "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
+    "status": "required",
+    "evidence": "If you don’t have a Harvard ID, please register by 10 a.m. on the day of the event to ensure your name is on the security list and you can access the building.",
+    "link": "https://hksexeced.tfaforms.net/f/registration?e=a4oPp000001mtG9IAI"
    },
    "audience": {
     "level": "unknown",
@@ -1419,15 +1376,15 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "",
-   "blurb": "",
+   "summary": "A talk by President Illa on shared prosperity, followed by a conversation and Q&A moderated by Dani Rodrik. Salvador Illa, President of the Government of Catalonia, and Professor Dani Rodrik will discuss what shared prosperity means and how it can guide public policy in today’s global context. Illa has served as…",
+   "blurb": "A talk by President Illa on shared prosperity, followed by a conversation and Q&A moderated by Dani Rodrik. Salvador Illa, President of the Government of Catalonia, and Professor Dani Rodrik will discuss what shared prosperity means and how it can guide…",
    "event_page": true,
    "notes": "",
-   "place_name": "Harvard Kennedy School",
-   "lat": 42.371989,
-   "lon": -71.121761,
-   "geo_method": "host",
-   "walk_min": 16
+   "place_name": "Littauer Building, Harvard Kennedy School",
+   "lat": 42.371045,
+   "lon": -71.12209,
+   "geo_method": "gazetteer",
+   "walk_min": 18
   },
   {
    "id": "e93de955aac3",
@@ -2391,6 +2348,49 @@
    "walk_min": 13
   },
   {
+   "id": "42e3a4995f50",
+   "title": "Events Calendar",
+   "url": "https://hls.harvard.edu/calendar/",
+   "source_id": "suggested",
+   "source_name": "Suggested calendar: HLS",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-10T12:00:00-05:00",
+   "end": null,
+   "date": "2026-12-10",
+   "all_day": true,
+   "location": "",
+   "online": false,
+   "host": "",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "unknown",
+    "group": "",
+    "evidence": "",
+    "basis": "none"
+   },
+   "summary": "Showing 0 events for the week starting 12/10/2026 Compact View There are no events today.",
+   "blurb": "",
+   "event_page": true,
+   "notes": "",
+   "place_name": "Harvard Law School",
+   "lat": 42.379106,
+   "lon": -71.119679,
+   "geo_method": "host",
+   "walk_min": 10
+  },
+  {
    "id": "4fb560137042",
    "title": "How to understand your audience: The upsides — and downsides — of existing tools",
    "url": "https://www.hks.harvard.edu/events/how-understand-your-audience-upsides-and-downsides-existing-tools",
@@ -2728,9 +2728,9 @@
     "evidence": ""
    },
    "registration": {
-    "status": "required",
-    "evidence": "RSVP link on the event page",
-    "link": "https://forms.gle/UZcocp7naB36LsmVA"
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
    },
    "audience": {
     "level": "unknown",
@@ -2738,8 +2738,8 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "Join the Social Innovation + Change Initiative’s (SICI) Assistant Director of Programs, Devin Samuels for a workshop on pitch preparation and performance. From international biotech start-ups to Harvard founders to accelerators across Rhode Island, Detroit, and Boston, Devin has coached hundreds of people to…",
-   "blurb": "Join the Social Innovation + Change Initiative’s (SICI) Assistant Director of Programs, Devin Samuels for a workshop on pitch preparation and performance. From international biotech start-ups to Harvard founders to accelerators across Rhode Island, Detroit…",
+   "summary": "Thank you for your interest! This event has reached capacity, and registration is now closed. Join the Social Innovation + Change Initiative’s (SICI) Assistant Director of Programs, Devin Samuels for a workshop on pitch preparation and performance. From international biotech start-ups to Harvard founders to…",
+   "blurb": "This event has reached capacity, and registration is now closed. Join the Social Innovation + Change Initiative’s (SICI) Assistant Director of Programs, Devin Samuels for a workshop on pitch preparation and performance. From international biotech start-ups to…",
    "event_page": true,
    "notes": "",
    "place_name": "Harvard Kennedy School",
@@ -2833,6 +2833,49 @@
    "lon": -71.116006,
    "geo_method": "address",
    "walk_min": 12
+  },
+  {
+   "id": "793463d1f0f1",
+   "title": "Hanukkah Candle Lighting",
+   "url": "https://events.college.harvard.edu/dso/event/226566-hanukkah-candle-lighting",
+   "source_id": "college",
+   "source_name": "Harvard College events",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2026-12-10T19:00:00-05:00",
+   "end": null,
+   "date": "2026-12-10",
+   "all_day": false,
+   "location": "52 Mt. Auburn Street",
+   "online": false,
+   "host": "Harvard Hillel",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "restricted",
+    "group": "Harvard College students",
+    "evidence": "Harvard College calendar, no sign it is open to others",
+    "basis": "default"
+   },
+   "summary": "Let’s come together to celebrate the light of Hanukkah! A warm welcome to grads, undergrads, and folks of any faith!",
+   "blurb": "Let’s come together to celebrate the light of Hanukkah! A warm welcome to grads, undergrads, and folks of any faith!",
+   "event_page": true,
+   "notes": "",
+   "place_name": "Harvard Hillel (Rosovsky Hall)",
+   "lat": 42.37139,
+   "lon": -71.117254,
+   "geo_method": "gazetteer",
+   "walk_min": 13
   },
   {
    "id": "b02749b5b7e6",
@@ -5398,7 +5441,7 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "As artificial intelligence transforms how societies operate, legal systems around the world are confronting urgent questions of culpability, accountability, and fundamental rights. Join Carr-Ryan Center Director, Professor Mathias Risse for a conversation with Sujeet Kumar, member of Parliament in India’s Rajya Sabha,…",
+   "summary": "As artificial intelligence transforms how societies operate, legal systems around the world are confronting urgent questions of culpability, accountability, and fundamental rights. Join Carr-Ryan Center Director, Professor Mathias Risse for a conversation with Sujeet Kumar, member of Parliament (MP) in India’s Rajya…",
    "blurb": "As artificial intelligence transforms how societies operate, legal systems around the world are confronting urgent questions of culpability, accountability, and fundamental rights. Join Carr-Ryan Center Director, Professor Mathias Risse for a conversation…",
    "event_page": true,
    "notes": "",
