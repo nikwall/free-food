@@ -399,6 +399,18 @@
     return evs;
   }
 
+  // Food view: when the whole scan window has no food event, other days and looser filters won't help, so say why.
+  // "" when there is something to find, or when the list is out of date. Spring term starts in late January.
+  function quietWeek() {
+    const w = state.data.window, md = w.start.slice(5);
+    if (w.end < dayKey(new Date())) return "";
+    if (state.data.events.some((ev) => hasFood(ev) && !(state.hideDone && isOver(ev)))) return "";
+    const until = fmtDay(w.end, { month: "long", day: "numeric" });
+    return md >= "12-20" || md <= "01-24"
+      ? `<b>Harvard is on winter recess.</b><br>No free food is listed through ${until}. It picks up again when classes start in late January.`
+      : `<b>A quiet week.</b><br>No free food is listed through ${until}. New events show up here as soon as they are posted.`;
+  }
+
   function renderList() {
     const evs = sortedDayEvents();
     const all = state.day === "all";
@@ -418,7 +430,7 @@
       html += EVENTS()
         ? `<div class="empty-state">No forwarded events ${all ? "coming up" : "this day"}.<br>Got an email about a good talk, screening or reading?
             ${fwd ? `Forward it to <a href="mailto:${esc(fwd)}">${esc(fwd)}</a> and it shows up here after the next update.` : ""}</div>`
-        : `<div class="empty-state">No food events match for this day.<br>Try another day or loosen the filters.</div>`;
+        : `<div class="empty-state">${quietWeek() || "No food events match for this day.<br>Try another day or loosen the filters."}</div>`;
     }
     let n = 0, lastDay = null;
     const numbered = evs.map((ev) => ({ ev, i: ev.lat != null ? ++n : null }));
