@@ -182,7 +182,9 @@ phones can install it as an app. A GitHub Actions workflow (`.github/workflows/p
 `scan.py` every three hours from 6 AM to 6 PM Boston time, builds the site with `tools/build_site.py`,
 and publishes it.
 It also saves the day's `data/events.json` back to the repository. If a scan looks broken (fewer than
-150 events, or HLS and HKS both failing), the workflow stops and yesterday's site stays up.
+25 events, HLS and HKS both failing, or the Gazette and College calendars both failing), the workflow
+stops and yesterday's site stays up. Few events alone are no fault: over the winter recess the
+calendars list fewer than 100, against about 400 in mid-term.
 
 One-time setup:
 1. Create a **public** repository on github.com (e.g. `free-food`), empty, without a README.

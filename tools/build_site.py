@@ -6,7 +6,7 @@ site/ = everything in web/ + the latest data/events.json. The GitHub Actions wor
 Refuses to build (exit code 1) when the scan looks broken, so the site keeps yesterday's list
 instead of showing an empty one.
 
-    python tools/build_site.py [--min-events 150] [--ping-votes]
+    python tools/build_site.py [--min-events 25] [--ping-votes]
 """
 import argparse
 import json
@@ -20,16 +20,23 @@ import requests
 ROOT = Path(__file__).resolve().parents[1]
 WEB, DATA, SITE = ROOT / "web", ROOT / "data", ROOT / "site"
 
+# Only an almost empty scan counts as broken. Quiet weeks are normal: the calendars list about 400 events
+# in mid-term but fewer than 100 over the winter recess, and a higher limit froze the site from 12 Dec 2026.
+MIN_EVENTS = 25
+# In each pair at least one calendar must have answered: the two richest in food, and the two largest.
+NEEDED = (("hls", "hks"), ("gazette", "college"))
+
 
 def check_scan(min_events):
     data = json.loads((DATA / "events.json").read_text(encoding="utf-8"))
     n, ok = data["stats"]["events"], [s["id"] for s in data["sources"] if s["ok"]]
     failed = [f'{s["id"]}: {s["error"]}' for s in data["sources"] if not s["ok"]]
     print(f"scan: {n} events, sources ok: {', '.join(ok)}" + (f"; FAILED: {failed}" if failed else ""))
-    if n < min_events or not ({"hls", "hks"} & set(ok)):
-        print(f"refusing to publish: fewer than {min_events} events or both HLS and HKS failed")
-        return False
-    return True
+    problems = [f"only {n} events (minimum {min_events})"] if n < min_events else []
+    problems += [f"{a} and {b} both failed" for a, b in NEEDED if not ({a, b} & set(ok))]
+    if problems:
+        print("refusing to publish: " + "; ".join(problems))
+    return not problems
 
 
 def ping_votes():
@@ -48,7 +55,7 @@ def ping_votes():
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--min-events", type=int, default=150)
+    ap.add_argument("--min-events", type=int, default=MIN_EVENTS)
     ap.add_argument("--ping-votes", action="store_true")
     args = ap.parse_args()
     if not check_scan(args.min_events):
