@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T12:56:07-05:00",
+ "generated_at": "2026-12-31T19:44:54-05:00",
  "window": {
   "start": "2026-12-31",
   "end": "2027-01-07"
@@ -32,7 +32,7 @@
    "error": null,
    "n_events": 1,
    "n_food": 0,
-   "seconds": 0.1
+   "seconds": 4.5
   },
   {
    "id": "hls",
@@ -42,7 +42,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 6.3
+   "seconds": 6.0
   },
   {
    "id": "college",
@@ -52,7 +52,7 @@
    "error": null,
    "n_events": 18,
    "n_food": 0,
-   "seconds": 0.3
+   "seconds": 0.4
   },
   {
    "id": "ash",
@@ -62,7 +62,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 2.9
+   "seconds": 2.8
   },
   {
    "id": "shorenstein",
@@ -72,7 +72,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 10.4
+   "seconds": 9.1
   },
   {
    "id": "fairbank",
@@ -82,7 +82,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 6.4
+   "seconds": 0.1
   },
   {
    "id": "newsletter",
@@ -92,7 +92,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 2.2
+   "seconds": 3.2
   },
   {
    "id": "suggested",
@@ -102,7 +102,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 0.9
+   "seconds": 1.0
   }
  ],
  "stats": {
@@ -112,7 +112,7 @@
   "forwarded": 0,
   "forwarded_listed": 0,
   "food_restricted": 0,
-  "seconds": 11.9
+  "seconds": 10.7
  },
  "events": [
   {
@@ -4418,9 +4418,9 @@
    "walk_min": 9
   },
   {
-   "id": "ea169f25bdd1",
+   "id": "e5a99a273d9a",
    "title": "Faculty Webinar: How to Thrive in People Management",
-   "url": "https://www.hks.harvard.edu/index%2Ephp/events/faculty-webinar-how-thrive-people-management",
+   "url": "https://www.hks.harvard.edu/events/faculty-webinar-how-thrive-people-management",
    "source_id": "hks",
    "source_name": "Harvard Kennedy School",
    "also_listed": [],
@@ -4431,18 +4431,18 @@
    "end": "2027-01-07T11:00:00-05:00",
    "date": "2027-01-07",
    "all_day": false,
-   "location": "",
-   "online": false,
-   "host": "",
+   "location": "Online",
+   "online": true,
+   "host": "Executive Education",
    "food": {
     "status": "none",
     "types": [],
     "evidence": ""
    },
    "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
+    "status": "required",
+    "evidence": "RSVP link on the event page",
+    "link": "https://harvard.zoom.us/webinar/register/WN_aaQz6SVJSmSciIcgaMAtDg#/registration"
    },
    "audience": {
     "level": "unknown",
@@ -4450,15 +4450,15 @@
     "evidence": "",
     "basis": "none"
    },
-   "summary": "",
-   "blurb": "",
+   "summary": "If you are feeling overwhelmed by your management responsibilities, you are not alone. 7 in 10 managers' report feeling so pressured or overwhelmed by people management that they would give it up altogether if they could. This is particularly true for new managers, often promoted for their strong technical skills,…",
+   "blurb": "If you are feeling overwhelmed by your management responsibilities, you are not alone. 7 in 10 managers' report feeling so pressured or overwhelmed by people management that they would give it up altogether if they could. This is particularly true for new…",
    "event_page": true,
    "notes": "",
-   "place_name": "Harvard Kennedy School",
-   "lat": 42.371989,
-   "lon": -71.121761,
-   "geo_method": "host",
-   "walk_min": 16
+   "place_name": "",
+   "lat": null,
+   "lon": null,
+   "geo_method": null,
+   "walk_min": null
   },
   {
    "id": "7bfb133364eb",
