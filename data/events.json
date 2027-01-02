@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T13:16:36-05:00",
+ "generated_at": "2027-01-01T19:45:10-05:00",
  "window": {
   "start": "2027-01-01",
   "end": "2027-01-08"
@@ -22,7 +22,7 @@
    "error": null,
    "n_events": 89,
    "n_food": 2,
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "id": "hks",
@@ -42,7 +42,7 @@
    "error": null,
    "n_events": 1,
    "n_food": 1,
-   "seconds": 6.0
+   "seconds": 6.8
   },
   {
    "id": "college",
@@ -52,7 +52,7 @@
    "error": null,
    "n_events": 19,
    "n_food": 0,
-   "seconds": 0.3
+   "seconds": 1.0
   },
   {
    "id": "ash",
@@ -62,7 +62,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 2.8
+   "seconds": 2.7
   },
   {
    "id": "shorenstein",
@@ -72,7 +72,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 9.1
+   "seconds": 9.3
   },
   {
    "id": "fairbank",
@@ -82,7 +82,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 6.7
+   "seconds": 0.0
   },
   {
    "id": "newsletter",
@@ -92,7 +92,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 1.6
+   "seconds": 1.5
   },
   {
    "id": "suggested",
@@ -102,7 +102,7 @@
    "error": null,
    "n_events": 0,
    "n_food": 0,
-   "seconds": 0.5
+   "seconds": 0.9
   }
  ],
  "stats": {
@@ -112,7 +112,7 @@
   "forwarded": 0,
   "forwarded_listed": 0,
   "food_restricted": 2,
-  "seconds": 10.1
+  "seconds": 11.0
  },
  "events": [
   {
@@ -804,49 +804,6 @@
    "walk_min": null
   },
   {
-   "id": "004a76dd368f",
-   "title": "Harvard University Women’s Basketball vs Dartmouth College",
-   "url": "https://events.college.harvard.edu/event/224531-harvard-university-womens-basketball-vs-dartmouth",
-   "source_id": "college",
-   "source_name": "Harvard College events",
-   "also_listed": [],
-   "aliases": [],
-   "suggested": null,
-   "forwarded": null,
-   "start": "2027-01-02T02:00:00-05:00",
-   "end": "2027-01-02T04:00:00-05:00",
-   "date": "2027-01-02",
-   "all_day": false,
-   "location": "Cambridge, Mass.",
-   "online": false,
-   "host": "Main Calendar",
-   "food": {
-    "status": "none",
-    "types": [],
-    "evidence": ""
-   },
-   "registration": {
-    "status": "unknown",
-    "evidence": "",
-    "link": ""
-   },
-   "audience": {
-    "level": "restricted",
-    "group": "Harvard College students",
-    "evidence": "Harvard College calendar, no sign it is open to others",
-    "basis": "default"
-   },
-   "summary": "Harvard University Women’s Basketball vs Dartmouth College Tickets: https://gocrimson.evenue.net/event/WB26/WB07?utm_source=website&utm_medium=schedule_page&utm_campaign=wbb_dartmouth",
-   "blurb": "",
-   "event_page": true,
-   "notes": "",
-   "place_name": "",
-   "lat": null,
-   "lon": null,
-   "geo_method": null,
-   "walk_min": null
-  },
-  {
    "id": "677dc5cb9bc3",
    "title": "Au: Origins Unearthed",
    "url": "https://www.hmnh.harvard.edu/au-origins-unearthed",
@@ -1146,6 +1103,49 @@
    "lon": -71.114113,
    "geo_method": "gazetteer",
    "walk_min": 7
+  },
+  {
+   "id": "658cce6dcd9a",
+   "title": "Harvard University Women’s Basketball vs Dartmouth College",
+   "url": "https://events.college.harvard.edu/event/224531-harvard-university-womens-basketball-vs-dartmouth",
+   "source_id": "college",
+   "source_name": "Harvard College events",
+   "also_listed": [],
+   "aliases": [],
+   "suggested": null,
+   "forwarded": null,
+   "start": "2027-01-02T14:00:00-05:00",
+   "end": "2027-01-02T16:00:00-05:00",
+   "date": "2027-01-02",
+   "all_day": false,
+   "location": "Cambridge, Mass.",
+   "online": false,
+   "host": "Main Calendar",
+   "food": {
+    "status": "none",
+    "types": [],
+    "evidence": ""
+   },
+   "registration": {
+    "status": "unknown",
+    "evidence": "",
+    "link": ""
+   },
+   "audience": {
+    "level": "restricted",
+    "group": "Harvard College students",
+    "evidence": "Harvard College calendar, no sign it is open to others",
+    "basis": "default"
+   },
+   "summary": "Harvard University Women’s Basketball vs Dartmouth College TV: ESPN+ Streaming Video: https://www.espn.com/watch/player/_/id/951cb94f-475f-41bb-a2d0-8e9bd1564b0b Tickets: https://gocrimson.evenue.net/event/WB26/WB07?utm_source=website&utm_medium=schedule_page&utm_campaign=wbb_dartmouth",
+   "blurb": "",
+   "event_page": true,
+   "notes": "",
+   "place_name": "",
+   "lat": null,
+   "lon": null,
+   "geo_method": null,
+   "walk_min": null
   },
   {
    "id": "eb45cf64861f",
